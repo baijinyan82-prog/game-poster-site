@@ -1,0 +1,2109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GAME POSTER · 游戏海报艺术画廊</title>
+
+<!-- ============ SEO / 社交分享 ============ -->
+<!-- 部署后请把下面的 https://example.com 换成你的真实域名，OG 图才能在微信/Twitter 正常显示 -->
+<meta name="description" content="GAME POSTER 游戏海报艺术画廊——将《巫师3》《赛博朋克2077》《荒野大镖客2》《生化危机》等经典游戏画面策展为高品质艺术纸印刷藏品，可凝视、可装裱、可收藏。">
+<meta name="keywords" content="游戏海报,艺术画廊,海报印刷,巫师3,赛博朋克2077,荒野大镖客,生化危机,game poster,art print">
+<meta name="theme-color" content="#FBF9F3">
+<link rel="canonical" href="https://example.com/">
+
+<!-- Open Graph (微信/Facebook/LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GAME POSTER">
+<meta property="og:title" content="GAME POSTER · 游戏海报艺术画廊">
+<meta property="og:description" content="把游戏，挂上墙。经典游戏画面策展为高品质艺术纸印刷藏品。">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:image" content="https://example.com/assets/img/4.jpg">
+<meta property="og:image:alt" content="《白狼远行》— 巫师3：狂猎 艺术海报">
+<meta property="og:locale" content="zh_CN">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GAME POSTER · 游戏海报艺术画廊">
+<meta name="twitter:description" content="把游戏，挂上墙。经典游戏画面策展为高品质艺术纸印刷藏品。">
+<meta name="twitter:image" content="https://example.com/assets/img/4.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBF9F3;
+  --paper-deep:#F4F0E6;
+  --ink:#17130C;
+  --ink-soft:#3A3426;
+  --muted:#7A7159;
+  --gold:#A8853D;
+  --sand:#C9B488;
+  --line:#E6DFCD;
+  --serif:"Noto Serif SC",serif;
+  --latin:"Cormorant Garamond","Noto Serif SC",serif;
+  --sans:"Noto Sans SC",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--serif);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--sand);color:var(--ink);}
+
+.wrap{max-width:1280px;margin:0 auto;padding:0 56px;}
+.eyebrow{
+  font-family:var(--sans);
+  font-size:12px;letter-spacing:.42em;
+  color:var(--gold);font-weight:400;
+}
+a{color:inherit;text-decoration:none;}
+a:focus-visible,button:focus-visible,.frame:focus-visible{outline:1.5px solid var(--gold);outline-offset:4px;}
+
+/* ---------- nav ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  background:color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;}
+.wordmark{
+  font-family:var(--latin);font-weight:600;font-size:20px;
+  letter-spacing:.34em;text-transform:uppercase;
+}
+.wordmark em{font-style:normal;color:var(--gold);}
+.nav-links{display:flex;gap:48px;align-items:center;}
+.nav-links a{
+  font-family:var(--sans);font-size:14px;letter-spacing:.34em;
+  color:var(--ink-soft);font-weight:400;
+  position:relative;padding:4px 0;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+  background:var(--gold);transition:width .4s cubic-bezier(.22,1,.36,1);
+}
+.nav-links a:hover::after{width:100%;}
+.nav-note{
+  font-family:var(--sans);font-size:12px;letter-spacing:.18em;
+  color:var(--muted);
+  border:1px solid var(--line);padding:8px 18px;border-radius:999px;
+}
+.nav-note b{color:var(--gold);font-weight:500;}
+.nav-right{display:flex;align-items:center;gap:22px;}
+.lang{position:relative;}
+.lang-btn{
+  display:flex;align-items:center;gap:9px;
+  background:none;border:none;cursor:pointer;padding:8px 4px;
+  font-family:var(--sans);font-size:12.5px;letter-spacing:.14em;color:var(--ink-soft);
+}
+.lang-btn .globe{color:var(--gold);font-size:13px;}
+.lang-btn .chev{color:var(--muted);font-size:13px;transition:transform .3s ease;}
+.lang.open .lang-btn .chev{transform:rotate(180deg);}
+.lang-menu{
+  position:absolute;right:0;top:calc(100% + 12px);
+  min-width:190px;list-style:none;
+  background:var(--paper);border:1px solid var(--line);
+  box-shadow:0 24px 50px -20px rgba(23,19,12,.3);
+  padding:8px;z-index:80;
+  opacity:0;transform:translateY(-8px);pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;
+}
+.lang.open .lang-menu{opacity:1;transform:none;pointer-events:auto;}
+.lang-menu li{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:11px 14px;cursor:pointer;
+  font-family:var(--sans);font-size:13px;letter-spacing:.06em;color:var(--ink-soft);
+  transition:background .25s ease,color .25s ease;
+}
+.lang-menu li:hover{background:var(--paper-deep);color:var(--ink);}
+.lang-menu li .tag{font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;}
+.lang-menu li.on{color:var(--gold);}
+.lang-menu li.on .tag{color:var(--gold);}
+
+/* ---------- hero ---------- */
+.hero{padding:130px 0 96px;position:relative;}
+.hero-copy{max-width:480px;}
+.hero h1{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(46px,5.6vw,84px);
+  line-height:1.18;
+  letter-spacing:.06em;
+  margin:26px 0 0;
+}
+.hero h1 .gold{color:var(--gold);}
+.hero .sub{
+  margin-top:28px;
+  font-family:var(--serif);font-weight:400;
+  font-size:clamp(16px,1.5vw,19px);
+  letter-spacing:.14em;line-height:2;color:var(--ink-soft);
+}
+.hero-meta{
+  margin-top:38px;padding-top:26px;border-top:1px solid var(--line);
+  font-family:var(--sans);font-size:13px;line-height:2.2;
+  letter-spacing:.12em;color:var(--muted);max-width:340px;font-weight:300;
+}
+.hero-meta b{color:var(--ink);font-weight:500;}
+
+/* —— 第一屏：3D 展台 —— */
+.hero-inner{
+  display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  gap:40px;align-items:center;
+}
+.hero-stage{
+  position:relative;
+  height:clamp(480px,58vh,640px);
+  perspective:1500px;
+}
+.stage-rig{
+  position:absolute;inset:0;
+  transform-style:preserve-3d;
+  transition:transform .5s cubic-bezier(.22,1,.36,1);
+  will-change:transform;
+}
+.scard{
+  position:absolute;left:50%;top:50%;
+  width:min(300px,30vw);
+  transform-style:preserve-3d;
+  transition:transform 1s cubic-bezier(.22,1,.36,1), filter 1s ease, opacity 1s ease;
+  cursor:pointer;
+  will-change:transform;
+}
+.scard::after{ /* 画框厚度 */
+  content:"";position:absolute;inset:0;
+  transform:translateZ(-8px) scale(1.015);
+  background:linear-gradient(135deg,#33291a,#191409);
+  z-index:-1;
+}
+.scard img{
+  display:block;width:100%;height:auto;
+  box-shadow:0 30px 70px -24px rgba(23,19,12,.55);
+  user-select:none;-webkit-user-drag:none;
+}
+.scard .psheen{
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg, rgba(255,255,255,0) 35%, rgba(255,253,245,.28) 50%, rgba(255,255,255,0) 65%);
+  opacity:0;transition:opacity .6s ease;mix-blend-mode:screen;
+  transform:translateZ(2px);
+}
+.scard.is-front .psheen{opacity:1;}
+/* 地面反射 */
+.scard .reflect{
+  position:absolute;top:100%;left:0;right:0;height:46%;
+  transform:translateZ(0) scaleY(-1);
+  background-size:100% auto;background-repeat:no-repeat;background-position:top;
+  -webkit-mask-image:linear-gradient(to top, rgba(0,0,0,.22), transparent 78%);
+          mask-image:linear-gradient(to top, rgba(0,0,0,.22), transparent 78%);
+  opacity:.7;pointer-events:none;
+  filter:blur(1px);
+}
+/* 展台底座光晕 + 地平线 */
+.hero-stage::before{
+  content:"";position:absolute;left:8%;right:8%;bottom:6%;height:90px;
+  background:radial-gradient(ellipse at center, rgba(23,19,12,.13), transparent 70%);
+  pointer-events:none;
+}
+.stage-caption{
+  position:absolute;left:0;right:0;bottom:-18px;
+  display:flex;align-items:baseline;justify-content:center;gap:22px;
+  transition:opacity .45s ease;
+}
+.stage-caption .hall{font-family:var(--sans);font-size:11px;letter-spacing:.3em;color:var(--gold);}
+.stage-caption .nm{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.06em;}
+.stage-caption .gm{font-family:var(--sans);font-size:12px;letter-spacing:.14em;color:var(--muted);font-weight:300;}
+.hero-rule{margin-top:84px;display:flex;align-items:center;gap:26px;}
+.hero-rule .ln{flex:1;height:1px;background:var(--line);}
+.hero-rule span{font-family:var(--sans);font-size:12px;letter-spacing:.4em;color:var(--muted);}
+
+.reveal{opacity:0;transform:translateY(26px);animation:rise 1.1s cubic-bezier(.22,1,.36,1) forwards;}
+.reveal.d1{animation-delay:.08s}.reveal.d2{animation-delay:.22s}.reveal.d3{animation-delay:.38s}.reveal.d4{animation-delay:.55s}
+@keyframes rise{to{opacity:1;transform:none;}}
+
+/* ---------- collection ---------- */
+.collection{padding:40px 0 60px;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:78px;}
+.sec-head h2{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(34px,4vw,52px);letter-spacing:.08em;
+}
+.sec-head .count{font-family:var(--sans);font-size:13px;letter-spacing:.3em;color:var(--muted);}
+.grid{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  column-gap:110px;row-gap:130px;
+}
+.work{display:flex;flex-direction:column;gap:30px;}
+.work:nth-child(even){--stagger:70px;transform:translateY(var(--stagger));}
+
+.frame{position:relative;perspective:1300px;cursor:pointer;}
+.frame::before{
+  content:"";position:absolute;inset:0;
+  transform:translate(16px,16px);
+  border:1px solid var(--sand);
+  transition:transform .6s cubic-bezier(.22,1,.36,1);
+  pointer-events:none;
+}
+.frame:hover::before{transform:translate(26px,26px);}
+.tilt{
+  position:relative;
+  transform-style:preserve-3d;
+  transition:transform .55s cubic-bezier(.22,1,.36,1), box-shadow .55s ease;
+  background:var(--paper-deep);
+  will-change:transform;
+}
+/* 纸张厚度（侧边） */
+.tilt::after{
+  content:"";position:absolute;inset:0;
+  transform:translateZ(-9px) scale(1.012);
+  background:linear-gradient(135deg,#33291a,#191409);
+  z-index:-1;
+}
+/* 动态投影层（跟随倾斜方向移动） */
+.shadow{
+  position:absolute;inset:6% 4%;
+  background:rgba(23,19,12,.34);
+  filter:blur(34px);
+  transform:translateZ(-60px) translateY(26px);
+  transition:transform .55s ease,opacity .55s ease;
+  z-index:-2;opacity:.75;
+  will-change:transform;
+}
+.frame:hover .shadow{opacity:1;}
+.tilt img{
+  display:block;width:100%;height:auto;
+  user-select:none;-webkit-user-drag:none;
+  transform:translateZ(1px);
+}
+.sheen{
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,253,245,.22) 48%, rgba(255,255,255,0) 62%);
+  opacity:0;transition:opacity .5s ease;
+  mix-blend-mode:screen;
+  transform:translateZ(2px);
+}
+.frame:hover .sheen{opacity:1;}
+/* 浮起的编号角标（悬停时从画面中"浮出"） */
+.float-no{
+  position:absolute;left:-14px;top:-18px;
+  font-family:var(--latin);font-style:italic;font-weight:500;
+  font-size:46px;color:var(--gold);
+  transform:translateZ(0);opacity:0;
+  transition:transform .6s cubic-bezier(.22,1,.36,1),opacity .5s ease;
+  pointer-events:none;text-shadow:0 2px 14px rgba(251,249,243,.9);
+}
+.frame:hover .float-no{transform:translateZ(60px);opacity:1;}
+.hint{
+  position:absolute;right:18px;bottom:16px;
+  font-family:var(--sans);font-size:12px;letter-spacing:.34em;
+  color:#fffdf5;background:rgba(23,19,12,.55);
+  padding:8px 16px 8px 19px;backdrop-filter:blur(4px);
+  opacity:0;transform:translateZ(40px) translateY(6px);
+  transition:.45s ease;pointer-events:none;
+}
+.frame:hover .hint{opacity:1;transform:translateZ(40px);}
+
+/* 馆藏铭牌 */
+.plate{
+  display:grid;grid-template-columns:auto 1fr auto;gap:0 22px;align-items:baseline;
+  border-top:1px solid var(--line);padding-top:20px;
+}
+.plate .no{font-family:var(--latin);font-size:12px;letter-spacing:.3em;color:var(--gold);font-weight:600;}
+.plate .title{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.06em;}
+.plate .cat{
+  font-family:var(--sans);font-size:12px;letter-spacing:.16em;color:var(--ink-soft);
+  border:1px solid var(--line);padding:7px 15px;border-radius:999px;white-space:nowrap;
+}
+.plate .meta{
+  grid-column:2/4;margin-top:12px;
+  font-family:var(--sans);font-size:12.5px;letter-spacing:.1em;color:var(--muted);line-height:1.95;font-weight:300;
+}
+
+/* 入场：3D 翻起 */
+.sr{opacity:0;transform:perspective(1200px) rotateX(9deg) translateY(60px);transform-origin:50% 100%;
+    transition:opacity 1.1s cubic-bezier(.22,1,.36,1),transform 1.1s cubic-bezier(.22,1,.36,1);}
+.sr.in{opacity:1;transform:perspective(1200px) rotateX(0) translateY(0);}
+.work:nth-child(even).sr{transform:perspective(1200px) rotateX(9deg) translateY(calc(var(--stagger) + 60px));}
+.work:nth-child(even).sr.in{transform:perspective(1200px) rotateX(0) translateY(var(--stagger));}
+
+/* ---------- index ---------- */
+.index{padding:170px 0 150px;}
+.index .sec-head{margin-bottom:54px;}
+.idx-row{
+  display:grid;grid-template-columns:90px 1fr auto auto;gap:30px;align-items:baseline;
+  padding:34px 6px;border-top:1px solid var(--line);
+  transition:background .4s ease,padding .4s ease;
+  cursor:pointer;
+}
+.idx-row:last-of-type{border-bottom:1px solid var(--line);}
+.idx-row:hover{background:var(--paper-deep);padding-left:22px;}
+.idx-row .n{font-family:var(--latin);font-size:13px;letter-spacing:.3em;color:var(--gold);font-weight:600;}
+.idx-row .nm{font-family:var(--serif);font-size:clamp(22px,2.6vw,32px);font-weight:500;letter-spacing:.08em;}
+.idx-row .pc{font-family:var(--sans);font-size:13px;letter-spacing:.2em;color:var(--muted);}
+.idx-row .arrow{
+  font-family:var(--latin);font-size:20px;color:var(--sand);
+  transition:transform .4s cubic-bezier(.22,1,.36,1),color .3s;
+}
+.idx-row:hover .arrow{transform:translateX(10px);color:var(--gold);}
+
+/* ---------- gallery subpage ---------- */
+.gallery{display:none;padding:150px 0 130px;}
+.gallery.show{display:block;animation:galIn .7s cubic-bezier(.22,1,.36,1);}
+@keyframes galIn{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:none;}}
+.gal-back{
+  display:inline-flex;align-items:center;gap:12px;
+  background:none;border:none;cursor:pointer;padding:8px 0;margin-bottom:44px;
+  font-family:var(--sans);font-size:13px;letter-spacing:.18em;color:var(--muted);
+  transition:color .3s ease,gap .3s ease;
+}
+.gal-back .arrow{color:var(--gold);font-size:16px;transition:transform .3s ease;}
+.gal-back:hover{color:var(--ink);gap:18px;}
+.gal-back:hover .arrow{transform:translateX(-4px);}
+.gal-head{margin-bottom:76px;max-width:880px;}
+.gal-eyebrow{display:flex;align-items:center;gap:16px;margin-bottom:22px;}
+.gal-eyebrow .n{font-family:var(--latin);font-size:13px;letter-spacing:.3em;color:var(--gold);font-weight:600;}
+.gal-eyebrow span:last-child{font-family:var(--sans);font-size:12px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase;}
+.gal-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,72px);letter-spacing:.06em;line-height:1.1;}
+.gal-count{margin-top:22px;font-family:var(--sans);font-size:13px;letter-spacing:.2em;color:var(--muted);}
+
+/* ---------- statement ---------- */
+.statement{padding:150px 0;border-top:1px solid var(--line);background:var(--paper-deep);}
+.statement .inner{max-width:880px;margin:0 auto;text-align:center;padding:0 56px;}
+.statement p{
+  font-family:var(--serif);
+  font-size:clamp(24px,3vw,36px);font-weight:400;line-height:1.9;letter-spacing:.08em;
+  margin-top:36px;
+}
+.statement p b{font-weight:600;color:var(--gold);}
+.statement .sub{
+  margin-top:34px;font-family:var(--sans);font-size:13.5px;letter-spacing:.18em;
+  color:var(--muted);line-height:2.4;font-weight:300;
+}
+
+/* ---------- newsletter ---------- */
+.newsletter{
+  padding:130px 0 120px;border-top:1px solid var(--line);
+  text-align:center;
+}
+.nl-eyebrow{
+  display:inline-flex;align-items:center;gap:16px;
+  font-family:var(--sans);font-size:12px;letter-spacing:.42em;color:var(--gold);
+  margin-bottom:26px;
+}
+.nl-eyebrow::before{content:"";width:40px;height:1px;background:var(--sand);}
+.newsletter h2{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(48px,7vw,96px);letter-spacing:.12em;line-height:1;
+}
+.newsletter .nl-sub{
+  margin-top:26px;font-family:var(--sans);font-size:13.5px;letter-spacing:.16em;
+  color:var(--muted);font-weight:300;
+}
+.nl-form{
+  margin:46px auto 0;max-width:580px;
+  display:flex;border:1px solid var(--ink);background:var(--paper);
+}
+.nl-form input{
+  flex:1;border:none;background:transparent;
+  padding:20px 24px;
+  font-family:var(--sans);font-size:14px;letter-spacing:.08em;color:var(--ink);
+}
+.nl-form input::placeholder{color:var(--muted);}
+.nl-form input:focus{outline:none;}
+.nl-form button{
+  border:none;background:var(--ink);color:var(--paper);cursor:pointer;
+  padding:0 40px;
+  font-family:var(--sans);font-size:14px;letter-spacing:.3em;
+  transition:background .3s ease;
+}
+.nl-form button:hover{background:var(--gold);}
+.nl-note{
+  margin-top:18px;font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:var(--muted);font-weight:300;
+  min-height:18px;
+}
+
+/* ---------- footer ---------- */
+footer{padding:84px 0 60px;background:var(--ink);color:var(--paper);}
+.foot-top{
+  display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px;
+  padding-bottom:60px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.foot-brand .wordmark{color:var(--paper);}
+.foot-brand p{
+  margin-top:18px;font-family:var(--sans);font-size:13px;line-height:2;
+  letter-spacing:.08em;color:rgba(251,249,243,.62);font-weight:300;max-width:260px;
+}
+.foot-col h4{
+  font-family:var(--sans);font-size:12px;letter-spacing:.28em;color:var(--gold);
+  font-weight:500;margin-bottom:20px;
+}
+.foot-col a{
+  display:block;font-family:var(--sans);font-size:13.5px;letter-spacing:.08em;
+  color:rgba(251,249,243,.72);font-weight:300;padding:8px 0;
+  transition:color .3s ease;
+}
+.foot-col a:hover{color:var(--paper);}
+.foot-bottom{
+  padding-top:34px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+}
+.foot-bottom small{
+  font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:rgba(251,249,243,.45);font-weight:300;line-height:1.9;
+}
+
+
+/* ---------- lightbox ---------- */
+.lb{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(20,17,10,.62);
+  backdrop-filter:blur(14px);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .5s ease;
+}
+.lb.open{opacity:1;pointer-events:auto;}
+.lb-card{
+  background:var(--paper);
+  width:min(1060px,92vw);max-height:90vh;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  overflow:hidden;
+  transform:translateY(34px) scale(.97);transition:transform .55s cubic-bezier(.22,1,.36,1);
+  box-shadow:0 60px 120px -30px rgba(0,0,0,.5);
+}
+.lb.open .lb-card{transform:none;}
+.lb-stage{
+  background:var(--paper-deep);
+  display:flex;align-items:center;justify-content:center;
+  padding:56px;perspective:1400px;min-height:420px;
+  touch-action:none;
+}
+.lb-tilt{
+  transform-style:preserve-3d;
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+  position:relative;max-height:calc(90vh - 112px);
+  cursor:grab;will-change:transform;
+}
+.lb-tilt:active{cursor:grabbing;}
+.lb-tilt::after{
+  content:"";position:absolute;inset:0;
+  transform:translateZ(-10px) scale(1.014);
+  background:linear-gradient(135deg,#33291a,#191409);
+  z-index:-1;
+}
+.lb-shadow{
+  position:absolute;inset:8% 5%;
+  background:rgba(23,19,12,.4);filter:blur(40px);
+  transform:translateZ(-80px) translateY(34px);
+  z-index:-2;will-change:transform;
+}
+.lb-tilt img{display:block;max-height:calc(90vh - 112px);max-width:100%;width:auto;user-select:none;-webkit-user-drag:none;transform:translateZ(1px);}
+.lb-tilt .sheen{opacity:1;}
+.lb-tip{
+  position:absolute;bottom:20px;left:50%;transform:translateX(-50%);
+  font-family:var(--sans);font-size:11.5px;letter-spacing:.3em;color:var(--muted);
+  pointer-events:none;white-space:nowrap;
+}
+.lb-info{padding:64px 58px 50px;display:flex;flex-direction:column;overflow:auto;}
+.lb-info .no{font-family:var(--latin);font-size:12px;letter-spacing:.34em;color:var(--gold);font-weight:600;}
+.lb-info h3{font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:600;letter-spacing:.08em;margin-top:18px;}
+.lb-info .game{
+  margin-top:12px;font-family:var(--sans);font-size:13.5px;letter-spacing:.22em;color:var(--ink-soft);
+}
+.lb-info .series{
+  display:inline-block;margin-top:18px;
+  font-family:var(--sans);font-size:12px;letter-spacing:.2em;color:var(--gold);
+  border:1px solid var(--sand);padding:7px 16px;border-radius:999px;
+}
+.lb-info .desc{
+  margin-top:28px;font-family:var(--serif);font-size:16px;line-height:2.2;color:var(--ink-soft);letter-spacing:.04em;
+}
+.lb-specs{margin-top:36px;border-top:1px solid var(--line);}
+.lb-specs div{
+  display:flex;justify-content:space-between;gap:20px;
+  padding:13px 2px;border-bottom:1px solid var(--line);
+  font-family:var(--sans);font-size:13px;letter-spacing:.12em;
+}
+.lb-specs dt{color:var(--muted);font-weight:300;}
+.lb-specs dd{color:var(--ink);text-align:right;}
+.lb-cta{margin-top:auto;padding-top:40px;display:flex;gap:18px;align-items:center;}
+.lb-cta .btn{
+  font-family:var(--sans);font-size:13px;letter-spacing:.3em;
+  border:1px solid var(--ink);padding:15px 32px;background:var(--ink);color:var(--paper);
+  cursor:default;
+}
+.lb-cta .soon{font-family:var(--sans);font-size:12px;letter-spacing:.18em;color:var(--gold);}
+.lb-close{
+  position:absolute;top:22px;right:26px;z-index:5;
+  background:none;border:none;cursor:pointer;
+  font-family:var(--sans);font-size:12px;letter-spacing:.3em;color:var(--muted);
+  padding:8px;
+}
+.lb-close:hover{color:var(--ink);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .wrap{padding:0 36px;}
+  .grid{column-gap:60px;row-gap:100px;}
+}
+@media (max-width:1100px){
+  .hero-inner{grid-template-columns:1fr;gap:60px;}
+  .hero-copy{max-width:560px;}
+  .hero-stage{height:clamp(420px,52vh,540px);}
+}
+@media (max-width:840px){
+  .nav-links{display:none;}
+  .nav-note{display:none;}
+  .hero{padding:120px 0 70px;}
+  .hero-stage{height:400px;}
+  .scard{width:min(220px,52vw);}
+  .stage-caption{bottom:-26px;flex-wrap:wrap;gap:10px 16px;}
+  .hero-rule{margin-top:86px;}
+  .nl-form{flex-direction:column;}
+  .nl-form button{padding:16px;}
+  .foot-top{grid-template-columns:1fr 1fr;gap:32px;}
+  .foot-brand{grid-column:1/3;}
+  .grid{grid-template-columns:1fr;row-gap:90px;}
+  .work:nth-child(even){--stagger:0px;transform:none;}
+  .lb-card{grid-template-columns:1fr;overflow:auto;}
+  .lb-stage{padding:36px;min-height:0;}
+  .lb-tilt img{max-height:56vh;}
+  .lb-info{padding:40px 36px;}
+  .idx-row{grid-template-columns:64px 1fr auto;}
+  .idx-row .arrow{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  .reveal,.sr{animation:none !important;transition:none !important;opacity:1 !important;}
+  .sr{transform:none !important;}
+  .work:nth-child(even).sr{transform:translateY(var(--stagger)) !important;}
+  .tilt,.lb-tilt{transition:none !important;}
+  .motes,.scroll-cue{display:none !important;}
+}
+
+/* ============ 新增动态效果 ============ */
+/* 1. 顶部阅读进度条 */
+.progress{
+  position:fixed;top:0;left:0;height:2px;width:0;z-index:90;
+  background:linear-gradient(90deg,var(--sand),var(--gold));
+  box-shadow:0 0 8px rgba(168,133,61,.5);
+  transition:width .1s linear;
+}
+/* 2. 导航随滚动凝练（加深底色与投影） */
+header{transition:background .4s ease,box-shadow .4s ease,border-color .4s ease;}
+header.condensed{
+  background:var(--paper);
+  backdrop-filter:blur(16px);
+  border-bottom-color:var(--sand);
+  box-shadow:0 10px 28px -12px rgba(23,19,12,.5);
+}
+header.condensed .nav{height:56px;}
+header.condensed .wordmark{font-size:18px;}
+.nav{transition:height .4s cubic-bezier(.22,1,.36,1);}
+.wordmark{transition:font-size .4s cubic-bezier(.22,1,.36,1);}
+/* 3. Hero 漂浮金尘 */
+.motes{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;}
+.mote{
+  position:absolute;bottom:-12px;border-radius:50%;
+  background:radial-gradient(circle, rgba(168,133,61,.95), rgba(168,133,61,.3) 55%, transparent 78%);
+  box-shadow:0 0 7px 1px rgba(168,133,61,.4);
+  opacity:0;animation:drift linear infinite;will-change:transform,opacity;
+}
+@keyframes drift{
+  0%{transform:translateY(0) translateX(0);opacity:0;}
+  12%{opacity:.95;}
+  85%{opacity:.7;}
+  100%{transform:translateY(-86vh) translateX(var(--dx,14px));opacity:0;}
+}
+.hero .wrap{position:relative;z-index:1;}
+/* 4. 向下滚动提示 */
+.scroll-cue{
+  position:absolute;left:50%;bottom:24px;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:7px;z-index:2;
+  font-family:var(--sans);font-size:10px;letter-spacing:.34em;color:var(--muted);
+  transition:opacity .5s ease;
+}
+.scroll-cue .dot{
+  width:1px;height:34px;background:linear-gradient(var(--sand),transparent);
+  position:relative;overflow:hidden;
+}
+.scroll-cue .dot::after{
+  content:"";position:absolute;left:0;top:-34px;width:1px;height:34px;
+  background:linear-gradient(transparent,var(--gold));
+  animation:cueRun 1.9s cubic-bezier(.5,0,.5,1) infinite;
+}
+@keyframes cueRun{0%{top:-34px;}60%,100%{top:34px;}}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="#">GAME<em>·</em>POSTER</a>
+    <nav class="nav-links">
+      <a href="#collection" data-i18n="nav_collection">馆藏</a>
+      <a href="#index" data-i18n="nav_index">分类</a>
+      <a href="#about" data-i18n="nav_about">关于</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" id="lang">
+        <button class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+          <span class="globe" aria-hidden="true">✺</span><span id="langCurrent">简体中文</span><span class="chev" aria-hidden="true">⌄</span>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="listbox"></ul>
+      </div>
+      <div class="nav-note"><span data-i18n="nav_note">印刷购藏</span> <b data-i18n="nav_note_b">即将上线</b></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="motes" id="motes" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow reveal d1" data-i18n="hero_eyebrow">始于二〇二六 · 游戏海报艺术档案</div>
+        <h1 class="reveal d2" data-i18n-html="hero_title">把游戏，<br><span class="gold">挂上墙。</span></h1>
+        <div class="sub reveal d3" data-i18n="hero_sub">四个游戏世界，被策展为可凝视、可收藏、可反复回访的装裱展品。</div>
+        <div class="hero-meta reveal d3" data-i18n-html="hero_meta">
+          作品以<b>高品质艺术纸</b>印刷，色彩经过校对，适合装裱悬挂。
+        </div>
+      </div>
+
+      <div class="hero-stage reveal d4" id="stage">
+        <div class="stage-rig" id="stageRig">
+          <div class="scard" data-idx="3">
+            <img data-k="4" alt="《白狼远行》— 巫师3：狂猎">
+            <div class="reflect"></div>
+            <div class="psheen"></div>
+          </div>
+          <div class="scard" data-idx="2">
+            <img data-k="3" alt="《风雪不归人》— 荒野大镖客：救赎2">
+            <div class="reflect"></div>
+            <div class="psheen"></div>
+          </div>
+          <div class="scard" data-idx="0">
+            <img data-k="1" alt="《殊途》— 生化危机系列">
+            <div class="reflect"></div>
+            <div class="psheen"></div>
+          </div>
+          <div class="scard" data-idx="1">
+            <img data-k="2" alt="《霓虹挽歌》— 赛博朋克 2077">
+            <div class="reflect"></div>
+            <div class="psheen"></div>
+          </div>
+        </div>
+        <div class="stage-caption" id="stageCaption">
+          <span class="hall"></span><span class="nm"></span><span class="gm"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-rule reveal d4">
+      <span data-i18n="rule_vol">第一卷</span><div class="ln"></div><span data-i18n="rule_count">四件作品</span><div class="ln"></div><span>二〇二六</span>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+    <span data-i18n="scroll_cue">向下浏览</span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+<!-- ============ COLLECTION ============ -->
+<section class="collection" id="collection">
+  <div class="wrap">
+    <div class="sec-head sr">
+      <h2 data-i18n="col_title">本季陈列</h2>
+      <div class="count" data-i18n="col_count">共四件 · 移动光标 · 点击细赏</div>
+    </div>
+
+    <div class="grid">
+
+      <article class="work sr" data-idx="0">
+        <div class="frame" tabindex="0" role="button" aria-label="细赏：殊途">
+          <div class="shadow"></div>
+          <div class="tilt">
+            <img data-k="1" alt="《殊途》— 生化危机4重制版海报，机密档案风格">
+            <div class="sheen"></div>
+            <div class="float-no">No.001</div>
+            <div class="hint" data-i18n="examine">细赏</div>
+          </div>
+        </div>
+        <div class="plate">
+          <div class="no">NO.001</div>
+          <div class="title">殊途</div>
+          <div class="cat">生化危机系列</div>
+          <div class="meta">机密卷宗式版面 · 做旧纸纹与红黑双色印调 · 61 × 91 厘米</div>
+        </div>
+      </article>
+
+      <article class="work sr" data-idx="1">
+        <div class="frame" tabindex="0" role="button" aria-label="细赏：霓虹挽歌">
+          <div class="shadow"></div>
+          <div class="tilt">
+            <img data-k="2" alt="《霓虹挽歌》— 赛博朋克2077海报，复古胶片质感">
+            <div class="sheen"></div>
+            <div class="float-no">No.002</div>
+            <div class="hint" data-i18n="examine">细赏</div>
+          </div>
+        </div>
+        <div class="plate">
+          <div class="no">NO.002</div>
+          <div class="title">霓虹挽歌</div>
+          <div class="cat">赛博朋克 2077</div>
+          <div class="meta">褪色胶片质感 · 霓虹紫青与暖肤色对位 · 61 × 91 厘米</div>
+        </div>
+      </article>
+
+      <article class="work sr" data-idx="2">
+        <div class="frame" tabindex="0" role="button" aria-label="细赏：风雪不归人">
+          <div class="shadow"></div>
+          <div class="tilt">
+            <img data-k="3" alt="《风雪不归人》— 荒野大镖客：救赎2海报">
+            <div class="sheen"></div>
+            <div class="float-no">No.003</div>
+            <div class="hint" data-i18n="examine">细赏</div>
+          </div>
+        </div>
+        <div class="plate">
+          <div class="no">NO.003</div>
+          <div class="title">风雪不归人</div>
+          <div class="cat">荒野大镖客：救赎2</div>
+          <div class="meta">冷调雪原与火光残烬 · 旧西部铅字排印 · 61 × 91 厘米</div>
+        </div>
+      </article>
+
+      <article class="work sr" data-idx="3">
+        <div class="frame" tabindex="0" role="button" aria-label="细赏：白狼远行">
+          <div class="shadow"></div>
+          <div class="tilt">
+            <img data-k="4" alt="《白狼远行》— 巫师3：狂猎海报，古典油画风格">
+            <div class="sheen"></div>
+            <div class="float-no">No.004</div>
+            <div class="hint" data-i18n="examine">细赏</div>
+          </div>
+        </div>
+        <div class="plate">
+          <div class="no">NO.004</div>
+          <div class="title">白狼远行</div>
+          <div class="cat">巫师3：狂猎</div>
+          <div class="meta">古典油画式构图 · 鎏金暮色与做旧版框 · 61 × 91 厘米</div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDEX ============ -->
+<section class="index" id="index">
+  <div class="wrap">
+    <div class="sec-head sr">
+      <h2 data-i18n="idx_title">馆藏分类</h2>
+      <div class="count" data-i18n="idx_count">第一卷 · 持续扩充</div>
+    </div>
+    <div class="sr">
+      <div class="idx-row" data-goto="0">
+        <span class="n">CAT.01</span>
+        <span class="nm">生化危机系列</span>
+        <span class="pc">一件作品</span>
+        <span class="arrow">→</span>
+      </div>
+      <div class="idx-row" data-goto="1">
+        <span class="n">CAT.02</span>
+        <span class="nm">赛博朋克 2077</span>
+        <span class="pc">一件作品</span>
+        <span class="arrow">→</span>
+      </div>
+      <div class="idx-row" data-goto="2">
+        <span class="n">CAT.03</span>
+        <span class="nm">荒野大镖客：救赎2</span>
+        <span class="pc">一件作品</span>
+        <span class="arrow">→</span>
+      </div>
+      <div class="idx-row" data-goto="3">
+        <span class="n">CAT.04</span>
+        <span class="nm">巫师3：狂猎</span>
+        <span class="pc">一件作品</span>
+        <span class="arrow">→</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY SUBPAGE ============ -->
+<section class="gallery" id="gallery" aria-hidden="true">
+  <div class="wrap">
+    <button class="gal-back" id="galBack">
+      <span class="arrow">←</span><span data-i18n="gal_back">返回馆藏分类</span>
+    </button>
+    <div class="gal-head">
+      <div class="gal-eyebrow"><span class="n" id="galNo"></span><span id="galKicker" data-i18n="gal_kicker">游戏分类</span></div>
+      <h2 id="galTitle"></h2>
+      <div class="gal-count" id="galCount"></div>
+    </div>
+    <div class="grid" id="galGrid"></div>
+  </div>
+</section>
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement" id="about">
+  <div class="inner sr">
+    <div class="eyebrow" data-i18n="stmt_eyebrow">策展的话</div>
+    <p data-i18n-html="stmt_p">我们相信，伟大的游戏画面值得离开屏幕——<br>
+    被<b>认真地印刷与装裱</b>，<br>
+    成为日常可以凝视的一幅画。</p>
+    <div class="sub" data-i18n-html="stmt_sub">精选艺术纸印刷 · 注重色彩还原与细节质感<br>线上购买功能正在筹备中，敬请期待。</div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter" id="newsletter">
+  <div class="wrap sr">
+    <div class="nl-eyebrow" data-i18n="nl_eyebrow">订阅通讯</div>
+    <h2 data-i18n="nl_title">保持灵感</h2>
+    <div class="nl-sub" data-i18n="nl_sub">新作上架、限量发售与展厅更新，第一时间送达。</div>
+    <div class="nl-form">
+      <input id="nlEmail" type="email" placeholder="电子邮箱" aria-label="电子邮箱" data-i18n-ph="nl_ph">
+      <button id="nlBtn" type="button" data-i18n="nl_btn">订阅</button>
+    </div>
+    <div class="nl-note" id="nlNote"></div>
+  </div>
+</section>
+
+
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" aria-hidden="true">
+  <div class="lb-card" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lbClose"><span data-i18n="lb_close">关闭</span> ✕</button>
+    <div class="lb-stage" id="lbStage">
+      <div class="lb-tilt" id="lbTilt">
+        <div class="lb-shadow" id="lbShadow"></div>
+        <img id="lbImg" src="" alt="">
+        <div class="sheen" id="lbSheen"></div>
+      </div>
+      <div class="lb-tip" data-i18n="lb_tip">移动赏析 · 按住拖拽可翻转</div>
+    </div>
+    <div class="lb-info">
+      <div class="no" id="lbNo"></div>
+      <h3 id="lbTitle"></h3>
+      <div class="game" id="lbGame"></div>
+      <span class="series" id="lbSeries"></span>
+      <div class="desc" id="lbDesc"></div>
+      <dl class="lb-specs" id="lbSpecs"></dl>
+      <div class="lb-cta">
+        <span class="btn" data-i18n="lb_reserve">收藏意向</span>
+        <span class="soon" data-i18n="lb_soon">即将上线</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ====== 语言中立的作品骨架（图片键、编号、海报尺寸） ====== */
+const WORK_KEYS=["re","cp","rdr","witcher"]; // 与陈列区 data-idx 0..3 对应
+const HALL_BY_IDX={0:3,1:4,2:2,3:1};         // 展台展厅编号
+
+/* ====== 多语言文案（按各语言母语者的习惯打磨，非逐字直译） ====== */
+const I18N={
+  zh:{ label:"简体中文", tag:"ZH", dir:"ltr",
+    nav_collection:"馆藏", nav_index:"分类", nav_about:"关于",
+    nav_note:"印刷购藏", nav_note_b:"即将上线",
+    hero_eyebrow:"始于二〇二六 · 游戏海报艺术档案",
+    hero_title:'把游戏，<br><span class="gold">挂上墙。</span>',
+    hero_sub:"四个游戏世界，被策展为可凝视、可收藏、可反复回访的装裱展品。",
+    hero_meta:"作品以<b>高品质艺术纸</b>印刷，色彩经过校对，适合装裱悬挂。",
+    rule_vol:"第一卷", rule_count:"四件作品",
+    col_title:"本季陈列", col_count:"共四件 · 移动光标 · 点击细赏",
+    examine:"细赏",
+    idx_title:"馆藏分类", idx_count:"第一卷 · 点击进入展厅", one_work:"一件作品",
+    stmt_eyebrow:"策展的话",
+    stmt_p:"我们相信，伟大的游戏画面值得离开屏幕——<br>被<b>认真地印刷与装裱</b>，<br>成为日常可以凝视的一幅画。",
+    stmt_sub:"精选艺术纸印刷 · 注重色彩还原与细节质感<br>线上购买功能正在筹备中，敬请期待。",
+    nl_eyebrow:"订阅通讯", nl_title:"保持灵感",
+    nl_sub:"新作上架、限量发售与展厅更新，第一时间送达。",
+    nl_ph:"电子邮箱", nl_btn:"订阅",
+    nl_bad:"请输入有效的电子邮箱。", nl_ok:"已收到，新作上架时会第一时间通知你。",
+    lb_close:"关闭", lb_tip:"移动赏析 · 按住拖拽可翻转", lb_reserve:"收藏意向", lb_soon:"即将上线",
+    gal_back:"返回馆藏分类", gal_kicker:"游戏分类", gal_total:"共 {n} 件作品",
+    spec_game:"所属游戏", spec_size:"尺寸", spec_craft:"工艺", spec_status:"上架状态",
+    val_size:"61 × 91 厘米", val_craft:"艺术纸印刷", val_status:"筹备中",
+    cats:{re:"生化危机系列", cp:"赛博朋克 2077", rdr:"荒野大镖客：救赎2", witcher:"巫师3：狂猎"},
+    works:{
+      re:{title:"殊途", game:"《生化危机4：重制版》艾达·王篇", series:"策展系列 · 黑色档案",
+        meta:"机密卷宗式版面 · 做旧纸纹与红黑双色印调 · 61 × 91 厘米",
+        desc:"以「机密卷宗」为母题：档案编号、条形码、拉丁文注脚与红黑双色印调层层叠合，艾达·王的孤独任务被封存为一份永不解密的文件。"},
+      cp:{title:"霓虹挽歌", game:"《赛博朋克 2077》朱迪·阿尔瓦雷斯", series:"策展系列 · 未来挽歌",
+        meta:"褪色胶片质感 · 霓虹紫青与暖肤色对位 · 61 × 91 厘米",
+        desc:"褪色胶片的颗粒之下，霓虹紫青与暖肤色互为对位。一封写给夜之城的情书：最坏的牢笼，是一颗关上的心。"},
+      rdr:{title:"风雪不归人", game:"《荒野大镖客：救赎2》萨迪·阿德勒", series:"策展系列 · 边疆史诗",
+        meta:"冷调雪原与火光残烬 · 旧西部铅字排印 · 61 × 91 厘米",
+        desc:"冷蓝雪原吞没了燃烧的家园，旧西部铅字静静压在画面之下。他们夺走一切，唯独留下了复仇——以及这张面孔上的风霜。"},
+      witcher:{title:"白狼远行", game:"《巫师3：狂猎》利维亚的杰洛特", series:"策展系列 · 高魔奇幻",
+        meta:"古典油画式构图 · 鎏金暮色与做旧版框 · 61 × 91 厘米",
+        desc:"鎏金暮色中的陶森特，古典油画式的回望构图。命运不是被接受之物，而是被改写之物——做旧版框让它像一页中世纪手抄本。"}
+    }
+  },
+
+  tw:{ label:"繁體中文", tag:"TW", dir:"ltr",
+    nav_collection:"館藏", nav_index:"分類", nav_about:"關於",
+    nav_note:"印刷收藏", nav_note_b:"即將上線",
+    hero_eyebrow:"始於二〇二六 · 遊戲海報藝術檔案",
+    hero_title:'讓遊戲，<br><span class="gold">成為一幅畫。</span>',
+    hero_sub:"四個遊戲世界，被策展為值得凝視、收藏與一再回訪的裝裱展品。",
+    hero_meta:"作品以<b>高品質藝術紙</b>印製，色彩皆經校對，適合裝裱懸掛。",
+    rule_vol:"第一卷", rule_count:"四件作品",
+    col_title:"本季陳列", col_count:"共四件 · 移動游標 · 點擊細賞",
+    examine:"細賞",
+    idx_title:"館藏分類", idx_count:"第一卷 · 點擊進入展廳", one_work:"一件作品",
+    stmt_eyebrow:"策展札記",
+    stmt_p:"我們相信，動人的遊戲畫面值得走出螢幕——<br>被<b>用心地印製與裝裱</b>，<br>成為日常裡值得駐足的一幅畫。",
+    stmt_sub:"精選藝術紙印製 · 講究色彩還原與細節質地<br>線上購買功能正在籌備，敬請期待。",
+    nl_eyebrow:"訂閱電子報", nl_title:"保持靈感",
+    nl_sub:"新作上架、限量發售與展廳更新，第一時間為你送上。",
+    nl_ph:"電子郵件", nl_btn:"訂閱",
+    nl_bad:"請輸入有效的電子郵件。", nl_ok:"已收到，新作上架時會第一時間通知你。",
+    lb_close:"關閉", lb_tip:"移動賞析 · 按住拖曳可翻轉", lb_reserve:"收藏意向", lb_soon:"即將上線",
+    gal_back:"返回館藏分類", gal_kicker:"遊戲分類", gal_total:"共 {n} 件作品",
+    spec_game:"所屬遊戲", spec_size:"尺寸", spec_craft:"工藝", spec_status:"上架狀態",
+    val_size:"61 × 91 公分", val_craft:"藝術紙印製", val_status:"籌備中",
+    cats:{re:"惡靈古堡系列", cp:"電馭叛客 2077", rdr:"碧血狂殺2", witcher:"巫師3：狂獵"},
+    works:{
+      re:{title:"殊途", game:"《惡靈古堡4：重製版》艾達·王篇", series:"策展系列 · 黑色檔案",
+        meta:"機密卷宗式版面 · 做舊紙紋與紅黑雙色印調 · 61 × 91 公分",
+        desc:"以「機密卷宗」為母題：檔案編號、條碼、拉丁文註腳與紅黑雙色印調層層交疊，艾達·王的孤獨任務被封存為一份永不解密的文件。"},
+      cp:{title:"霓虹輓歌", game:"《電馭叛客 2077》茱蒂·艾爾瓦雷茲", series:"策展系列 · 未來輓歌",
+        meta:"褪色膠片質感 · 霓虹紫青與暖膚色對位 · 61 × 91 公分",
+        desc:"在褪色膠片的顆粒之下，霓虹紫青與暖膚色彼此對位。一封寫給夜城的情書：最壞的牢籠，是一顆關上的心。"},
+      rdr:{title:"風雪不歸人", game:"《碧血狂殺2》莎蒂·艾德勒", series:"策展系列 · 邊疆史詩",
+        meta:"冷調雪原與火光殘燼 · 舊西部鉛字排印 · 61 × 91 公分",
+        desc:"冷藍雪原吞沒了燃燒的家園，舊西部鉛字靜靜壓在畫面之下。他們奪走一切，唯獨留下復仇——以及這張臉上的風霜。"},
+      witcher:{title:"白狼遠行", game:"《巫師3：狂獵》利維亞的傑洛特", series:"策展系列 · 高魔奇幻",
+        meta:"古典油畫式構圖 · 鎏金暮色與做舊畫框 · 61 × 91 公分",
+        desc:"鎏金暮色中的托桑特，古典油畫般的回望構圖。命運不是被接受之物，而是被改寫之物——做舊畫框讓它宛如一頁中世紀手抄本。"}
+    }
+  },
+
+  en:{ label:"English", tag:"EN", dir:"ltr",
+    nav_collection:"Collection", nav_index:"Galleries", nav_about:"About",
+    nav_note:"Prints", nav_note_b:"Coming soon",
+    hero_eyebrow:"Est. 2026 · An archive of game poster art",
+    hero_title:'Your favorite game,<br><span class="gold">framed.</span>',
+    hero_sub:"Four game worlds, curated as framed works made to be looked at, collected, and returned to.",
+    hero_meta:"Printed on <b>fine art paper</b> with proofed color — ready to frame and hang.",
+    rule_vol:"Volume I", rule_count:"Four works",
+    col_title:"On view this season", col_count:"Four works · move your cursor · click to view",
+    examine:"View",
+    idx_title:"Galleries", idx_count:"Volume I · enter a gallery", one_work:"One work",
+    stmt_eyebrow:"Curator's note",
+    stmt_p:"We believe a great game frame deserves to leave the screen —<br>to be <b>printed and framed with care</b>,<br>and become a picture worth pausing on.",
+    stmt_sub:"Printed on fine art paper, with attention to color and detail.<br>Online purchasing is in the works — stay tuned.",
+    nl_eyebrow:"Newsletter", nl_title:"Stay inspired",
+    nl_sub:"New releases, limited drops, and gallery updates — straight to your inbox.",
+    nl_ph:"Email address", nl_btn:"Subscribe",
+    nl_bad:"Please enter a valid email address.", nl_ok:"You're in — we'll let you know the moment new work goes live.",
+    lb_close:"Close", lb_tip:"Move to explore · drag to rotate", lb_reserve:"Reserve", lb_soon:"Coming soon",
+    gal_back:"Back to galleries", gal_kicker:"Game gallery", gal_total:"{n} works",
+    spec_game:"Game", spec_size:"Size", spec_craft:"Medium", spec_status:"Status",
+    val_size:'24 × 36 in (61 × 91 cm)', val_craft:"Fine art print", val_status:"Coming soon",
+    cats:{re:"Resident Evil", cp:"Cyberpunk 2077", rdr:"Red Dead Redemption II", witcher:"The Witcher 3"},
+    works:{
+      re:{title:"Separate Ways", game:"Resident Evil 4 Remake · Ada Wong", series:"Series · Noir Dossier",
+        meta:"Classified-dossier layout · aged paper grain, red-and-black duotone · 24 × 36 in",
+        desc:"Built like a classified file — case numbers, barcodes, Latin marginalia and a red-black duotone stacked layer on layer. Ada Wong's solo mission, sealed as a document that's never declassified."},
+      cp:{title:"Neon Elegy", game:"Cyberpunk 2077 · Judy Alvarez", series:"Series · Neon Elegy",
+        meta:"Faded-film texture · neon violet-and-teal against warm skin · 24 × 36 in",
+        desc:"Under faded film grain, neon violet and teal play off warm skin tones. A love letter to Night City: the worst prison is a closed heart."},
+      rdr:{title:"No Way Home", game:"Red Dead Redemption II · Sadie Adler", series:"Series · Frontier",
+        meta:"Cold snowfields and dying embers · old-Western letterpress · 24 × 36 in",
+        desc:"Cold blue snowfields swallow a burning homestead, old-Western type pressed quietly beneath. They took everything — and left only revenge, and the weather written on her face."},
+      witcher:{title:"The Long Road", game:"The Witcher 3: Wild Hunt · Geralt of Rivia", series:"Series · High Fantasy",
+        meta:"Classical oil-painting composition · gilded dusk, distressed frame · 24 × 36 in",
+        desc:"Toussaint at gilded dusk, framed like a classical oil with a backward glance. Destiny isn't something we accept but something we change — the distressed border makes it read like a page from a medieval manuscript."}
+    }
+  },
+
+  fr:{ label:"Français", tag:"FR", dir:"ltr",
+    nav_collection:"Collection", nav_index:"Galeries", nav_about:"À propos",
+    nav_note:"Tirages", nav_note_b:"Bientôt",
+    hero_eyebrow:"Depuis 2026 · Une archive de l'affiche de jeu vidéo",
+    hero_title:'Le jeu devient<br><span class="gold">œuvre.</span>',
+    hero_sub:"Quatre univers de jeu, mis en scène comme des œuvres encadrées, faites pour être contemplées, collectionnées et revisitées.",
+    hero_meta:"Imprimé sur <b>papier beaux-arts</b>, colorimétrie validée — prêt à encadrer.",
+    rule_vol:"Volume I", rule_count:"Quatre œuvres",
+    col_title:"À l'affiche cette saison", col_count:"Quatre œuvres · déplacez le curseur · cliquez pour voir",
+    examine:"Voir",
+    idx_title:"Galeries", idx_count:"Volume I · entrez dans une galerie", one_work:"Une œuvre",
+    stmt_eyebrow:"Note du commissaire",
+    stmt_p:"Une grande image de jeu mérite, selon nous, de quitter l'écran —<br>d'être <b>imprimée et encadrée avec soin</b>,<br>pour devenir un tableau devant lequel on s'arrête.",
+    stmt_sub:"Impression sur papier beaux-arts, fidèle aux couleurs et aux détails.<br>La vente en ligne est en préparation — restez à l'écoute.",
+    nl_eyebrow:"Newsletter", nl_title:"Gardez l'inspiration",
+    nl_sub:"Nouveautés, éditions limitées et actualités des galeries, directement dans votre boîte mail.",
+    nl_ph:"Adresse e-mail", nl_btn:"S'abonner",
+    nl_bad:"Veuillez saisir une adresse e-mail valide.", nl_ok:"C'est noté — nous vous préviendrons dès la mise en ligne des nouveautés.",
+    lb_close:"Fermer", lb_tip:"Bougez pour explorer · glissez pour pivoter", lb_reserve:"Réserver", lb_soon:"Bientôt",
+    gal_back:"Retour aux galeries", gal_kicker:"Galerie du jeu", gal_total:"{n} œuvres",
+    spec_game:"Jeu", spec_size:"Format", spec_craft:"Support", spec_status:"Statut",
+    val_size:"61 × 91 cm", val_craft:"Tirage beaux-arts", val_status:"Bientôt",
+    cats:{re:"Resident Evil", cp:"Cyberpunk 2077", rdr:"Red Dead Redemption II", witcher:"The Witcher 3"},
+    works:{
+      re:{title:"Voies séparées", game:"Resident Evil 4 Remake · Ada Wong", series:"Série · Dossier noir",
+        meta:"Mise en page de dossier classé · grain de papier vieilli, bichromie rouge et noir · 61 × 91 cm",
+        desc:"Conçue comme un dossier classé : numéros de référence, codes-barres, notes latines et bichromie rouge-noir superposées. La mission solitaire d'Ada Wong, scellée comme un document jamais déclassifié."},
+      cp:{title:"Élégie néon", game:"Cyberpunk 2077 · Judy Alvarez", series:"Série · Élégie néon",
+        meta:"Texture de pellicule passée · violet et turquoise néon sur peau chaude · 61 × 91 cm",
+        desc:"Sous le grain d'une pellicule passée, le violet et le turquoise néon répondent aux tons chauds de la peau. Une lettre d'amour à Night City : la pire des prisons est un cœur fermé."},
+      rdr:{title:"Sans retour", game:"Red Dead Redemption II · Sadie Adler", series:"Série · Frontière",
+        meta:"Neiges froides et braises mourantes · typographie du vieil Ouest · 61 × 91 cm",
+        desc:"Les neiges bleutées engloutissent une ferme en flammes, la typographie du vieil Ouest pressée en silence. On lui a tout pris — il ne reste que la vengeance, et les intempéries gravées sur son visage."},
+      witcher:{title:"La longue route", game:"The Witcher 3: Wild Hunt · Geralt de Riv", series:"Série · Haute fantasy",
+        meta:"Composition de peinture à l'huile classique · crépuscule doré, cadre patiné · 61 × 91 cm",
+        desc:"Toussaint au crépuscule doré, cadrée comme une huile classique, dans un dernier regard en arrière. Le destin ne s'accepte pas, il se change — la bordure patinée lui donne des airs de page de manuscrit médiéval."}
+    }
+  },
+
+  es:{ label:"Español", tag:"ES", dir:"ltr",
+    nav_collection:"Colección", nav_index:"Galerías", nav_about:"Acerca de",
+    nav_note:"Láminas", nav_note_b:"Próximamente",
+    hero_eyebrow:"Desde 2026 · Un archivo del cartel de videojuego",
+    hero_title:'Tu juego,<br><span class="gold">obra de arte.</span>',
+    hero_sub:"Cuatro mundos de videojuego, presentados como obras enmarcadas para contemplar, coleccionar y volver a mirar.",
+    hero_meta:"Impreso en <b>papel de bellas artes</b>, con color calibrado — listo para enmarcar.",
+    rule_vol:"Volumen I", rule_count:"Cuatro obras",
+    col_title:"En exposición esta temporada", col_count:"Cuatro obras · mueve el cursor · haz clic para ver",
+    examine:"Ver",
+    idx_title:"Galerías", idx_count:"Volumen I · entra en una galería", one_work:"Una obra",
+    stmt_eyebrow:"Nota del comisario",
+    stmt_p:"Creemos que un gran fotograma de juego merece salir de la pantalla —<br>ser <b>impreso y enmarcado con cuidado</b>,<br>y convertirse en un cuadro ante el que detenerse.",
+    stmt_sub:"Impreso en papel de bellas artes, cuidando el color y el detalle.<br>La compra en línea está en preparación — muy pronto.",
+    nl_eyebrow:"Boletín", nl_title:"Sigue inspirado",
+    nl_sub:"Novedades, ediciones limitadas y actualizaciones de galería, directo a tu correo.",
+    nl_ph:"Correo electrónico", nl_btn:"Suscribirse",
+    nl_bad:"Introduce un correo electrónico válido.", nl_ok:"Listo — te avisaremos en cuanto haya obra nueva.",
+    lb_close:"Cerrar", lb_tip:"Mueve para explorar · arrastra para girar", lb_reserve:"Reservar", lb_soon:"Próximamente",
+    gal_back:"Volver a las galerías", gal_kicker:"Galería del juego", gal_total:"{n} obras",
+    spec_game:"Juego", spec_size:"Tamaño", spec_craft:"Soporte", spec_status:"Estado",
+    val_size:"61 × 91 cm", val_craft:"Impresión de bellas artes", val_status:"Próximamente",
+    cats:{re:"Resident Evil", cp:"Cyberpunk 2077", rdr:"Red Dead Redemption II", witcher:"The Witcher 3"},
+    works:{
+      re:{title:"Caminos separados", game:"Resident Evil 4 Remake · Ada Wong", series:"Serie · Expediente negro",
+        meta:"Maquetación de expediente clasificado · grano de papel envejecido, bitono rojo y negro · 61 × 91 cm",
+        desc:"Compuesta como un expediente clasificado: números de registro, códigos de barras, notas en latín y un bitono rojo-negro superpuestos. La misión en solitario de Ada Wong, sellada como un documento que nunca se desclasifica."},
+      cp:{title:"Elegía de neón", game:"Cyberpunk 2077 · Judy Alvarez", series:"Serie · Elegía de neón",
+        meta:"Textura de película desvaída · violeta y turquesa de neón sobre piel cálida · 61 × 91 cm",
+        desc:"Bajo el grano de una película desvaída, el violeta y el turquesa de neón dialogan con los tonos cálidos de la piel. Una carta de amor a Night City: la peor prisión es un corazón cerrado."},
+      rdr:{title:"Sin regreso", game:"Red Dead Redemption II · Sadie Adler", series:"Serie · Frontera",
+        meta:"Nieves frías y rescoldos · tipografía del viejo Oeste · 61 × 91 cm",
+        desc:"Las nieves azuladas se tragan una granja en llamas, con la tipografía del viejo Oeste impresa en silencio. Se lo quitaron todo — y solo quedó la venganza, y la intemperie escrita en su rostro."},
+      witcher:{title:"El largo camino", game:"The Witcher 3: Wild Hunt · Geralt de Rivia", series:"Serie · Alta fantasía",
+        meta:"Composición de pintura al óleo clásica · ocaso dorado, marco envejecido · 61 × 91 cm",
+        desc:"Toussaint en un ocaso dorado, encuadrada como un óleo clásico, con una última mirada atrás. El destino no se acepta, se cambia — el borde envejecido la hace parecer una página de un manuscrito medieval."}
+    }
+  },
+
+  pt:{ label:"Português (BR)", tag:"BR", dir:"ltr",
+    nav_collection:"Coleção", nav_index:"Galerias", nav_about:"Sobre",
+    nav_note:"Pôsteres", nav_note_b:"Em breve",
+    hero_eyebrow:"Desde 2026 · Um acervo do pôster de videogame",
+    hero_title:'Seu jogo virou<br><span class="gold">arte.</span>',
+    hero_sub:"Quatro mundos de videogame, apresentados como obras emolduradas para contemplar, colecionar e revisitar.",
+    hero_meta:"Impresso em <b>papel fine art</b>, com cor calibrada — pronto para emoldurar.",
+    rule_vol:"Volume I", rule_count:"Quatro obras",
+    col_title:"Em exposição nesta temporada", col_count:"Quatro obras · mova o cursor · clique para ver",
+    examine:"Ver",
+    idx_title:"Galerias", idx_count:"Volume I · entre numa galeria", one_work:"Uma obra",
+    stmt_eyebrow:"Nota do curador",
+    stmt_p:"Acreditamos que um grande quadro de jogo merece sair da tela —<br>ser <b>impresso e emoldurado com cuidado</b>,<br>e virar uma imagem diante da qual vale a pena parar.",
+    stmt_sub:"Impressão em papel fine art, com atenção à cor e aos detalhes.<br>A compra on-line está a caminho — fique de olho.",
+    nl_eyebrow:"Newsletter", nl_title:"Continue inspirado",
+    nl_sub:"Lançamentos, edições limitadas e novidades das galerias, direto no seu e-mail.",
+    nl_ph:"E-mail", nl_btn:"Inscrever-se",
+    nl_bad:"Digite um e-mail válido.", nl_ok:"Tudo certo — avisaremos assim que sair obra nova.",
+    lb_close:"Fechar", lb_tip:"Mova para explorar · arraste para girar", lb_reserve:"Reservar", lb_soon:"Em breve",
+    gal_back:"Voltar às galerias", gal_kicker:"Galeria do jogo", gal_total:"{n} obras",
+    spec_game:"Jogo", spec_size:"Tamanho", spec_craft:"Suporte", spec_status:"Status",
+    val_size:"61 × 91 cm", val_craft:"Impressão fine art", val_status:"Em breve",
+    cats:{re:"Resident Evil", cp:"Cyberpunk 2077", rdr:"Red Dead Redemption II", witcher:"The Witcher 3"},
+    works:{
+      re:{title:"Caminhos Opostos", game:"Resident Evil 4 Remake · Ada Wong", series:"Série · Dossiê Noir",
+        meta:"Diagramação de dossiê confidencial · grão de papel envelhecido, bitom vermelho e preto · 61 × 91 cm",
+        desc:"Montada como um dossiê confidencial: números de registro, códigos de barras, notas em latim e um bitom vermelho-preto sobrepostos. A missão solo de Ada Wong, lacrada como um documento que nunca é revelado."},
+      cp:{title:"Elegia Neon", game:"Cyberpunk 2077 · Judy Alvarez", series:"Série · Elegia Neon",
+        meta:"Textura de filme desbotado · violeta e turquesa neon sobre pele quente · 61 × 91 cm",
+        desc:"Sob o grão de um filme desbotado, o violeta e o turquesa neon conversam com os tons quentes da pele. Uma carta de amor a Night City: a pior prisão é um coração fechado."},
+      rdr:{title:"Sem Volta", game:"Red Dead Redemption II · Sadie Adler", series:"Série · Fronteira",
+        meta:"Neve fria e brasas · tipografia do velho Oeste · 61 × 91 cm",
+        desc:"A neve azulada engole uma fazenda em chamas, com a tipografia do velho Oeste impressa em silêncio. Tiraram tudo dela — e sobrou só a vingança, e o tempo gravado no rosto."},
+      witcher:{title:"A Longa Estrada", game:"The Witcher 3: Wild Hunt · Geralt de Rívia", series:"Série · Alta Fantasia",
+        meta:"Composição de pintura a óleo clássica · entardecer dourado, moldura envelhecida · 61 × 91 cm",
+        desc:"Toussaint no entardecer dourado, enquadrada como um óleo clássico, num último olhar para trás. O destino não se aceita, se muda — a borda envelhecida a faz parecer uma página de manuscrito medieval."}
+    }
+  },
+
+  ja:{ label:"日本語", tag:"JA", dir:"ltr",
+    nav_collection:"コレクション", nav_index:"ギャラリー", nav_about:"概要",
+    nav_note:"プリント", nav_note_b:"近日公開",
+    hero_eyebrow:"2026年始動 · ゲームポスターのアートアーカイブ",
+    hero_title:'その一枚を、<br><span class="gold">作品に。</span>',
+    hero_sub:"4つのゲーム世界を、見つめ、所有し、また訪れたくなる額装作品としてキュレーション。",
+    hero_meta:"<b>高品質アート紙</b>に印刷し、色も調整済み。額装してそのまま飾れます。",
+    rule_vol:"第一巻", rule_count:"全4点",
+    col_title:"今季の展示", col_count:"全4点 · カーソルを動かす · クリックで鑑賞",
+    examine:"鑑賞",
+    idx_title:"ギャラリー", idx_count:"第一巻 · 展示室へ", one_work:"1点",
+    stmt_eyebrow:"キュレーターより",
+    stmt_p:"優れたゲームの一場面は、画面を離れる価値がある——<br><b>丁寧に印刷し、額装して</b>、<br>日々ふと足を止めて見入る一枚に。",
+    stmt_sub:"アート紙にプリントし、色と質感にこだわって。<br>オンライン販売は準備中です。どうぞお楽しみに。",
+    nl_eyebrow:"ニュースレター", nl_title:"インスピレーションを絶やさない",
+    nl_sub:"新作・数量限定・ギャラリー更新の情報を、いち早くお届けします。",
+    nl_ph:"メールアドレス", nl_btn:"登録する",
+    nl_bad:"有効なメールアドレスを入力してください。", nl_ok:"登録しました。新作が公開され次第お知らせします。",
+    lb_close:"閉じる", lb_tip:"動かして鑑賞 · ドラッグで回転", lb_reserve:"取り置き希望", lb_soon:"近日公開",
+    gal_back:"ギャラリー一覧へ戻る", gal_kicker:"ゲーム別ギャラリー", gal_total:"全 {n} 点",
+    spec_game:"ゲーム", spec_size:"サイズ", spec_craft:"仕様", spec_status:"ステータス",
+    val_size:"61 × 91 cm", val_craft:"アート紙プリント", val_status:"準備中",
+    cats:{re:"バイオハザード", cp:"サイバーパンク 2077", rdr:"レッド・デッド・リデンプション II", witcher:"ウィッチャー3"},
+    works:{
+      re:{title:"セパレートウェイズ", game:"バイオハザード RE:4 · エイダ・ウォン", series:"シリーズ · ノワール・ドシエ",
+        meta:"機密ファイル風レイアウト · 古びた紙の質感、赤と黒の2色刷り · 61 × 91 cm",
+        desc:"「機密ファイル」をモチーフに、整理番号・バーコード・ラテン語の脚注・赤黒2色刷りを幾重にも重ねた一枚。エイダ・ウォンの孤独な任務が、決して解禁されない文書として封じられている。"},
+      cp:{title:"ネオンの哀歌", game:"サイバーパンク 2077 · ジュディ・アルバレス", series:"シリーズ · ネオン・エレジー",
+        meta:"色あせたフィルムの質感 · ネオンの紫青と暖かな肌色の対比 · 61 × 91 cm",
+        desc:"色あせたフィルムの粒子の下で、ネオンの紫青と暖かな肌色が呼応する。ナイトシティへのラブレター——最悪の牢獄とは、閉ざした心のこと。"},
+      rdr:{title:"還らざる者", game:"レッド・デッド・リデンプション II · サディ・アドラー", series:"シリーズ · フロンティア",
+        meta:"冷たい雪原と燃え残る残り火 · 旧西部の活版印刷 · 61 × 91 cm",
+        desc:"青く冷たい雪原が燃える家を呑み込み、旧西部の活字が静かに画面の底に沈む。すべてを奪われ、残されたのは復讐だけ——そして、この顔に刻まれた風雪。"},
+      witcher:{title:"白狼の旅路", game:"ウィッチャー3 ワイルドハント · リヴィアのゲラルト", series:"シリーズ · ハイファンタジー",
+        meta:"古典絵画風の構図 · 金色の黄昏と使い込まれた額縁 · 61 × 91 cm",
+        desc:"金色の黄昏に染まるトゥサン、古典油彩のように振り返る構図。運命とは受け入れるものではなく、変えるもの——使い込まれた縁取りが、中世の写本の一葉のように見せる。"}
+    }
+  }
+};
+const LANG_ORDER=["en","zh","tw","fr","es","pt","ja"];
+
+let LANG="zh";
+function T(){return I18N[LANG];}
+
+/* WORKS：从当前语言动态生成（供灯箱、陈列、展台共用） */
+function buildWorks(){
+  const t=T();
+  return WORK_KEYS.map((k,i)=>{
+    const w=t.works[k], no="NO.00"+(i+1);
+    return {key:k, no, title:w.title, game:w.game, series:w.series, meta:w.meta, desc:w.desc,
+      cat:t.cats[k],
+      specs:[[t.spec_game,t.cats[k]],[t.spec_size,t.val_size],[t.spec_craft,t.val_craft],[t.spec_status,t.val_status]]};
+  });
+}
+let WORKS=buildWorks();
+
+/* ====== 游戏分类与子页作品数据（16 张新海报，七语本地化） ====== */
+/* 分类顺序与首页 idx-row 对应：0=re 1=cp 2=rdr 3=witcher */
+const GAL_KEYS=["re","cp","rdr","witcher"];
+/* 每个分类下的作品（图片键 imgKey 指向 IMG2 字典） */
+const GAL_MEMBERS={
+  re:[
+    {img:"re_main", main:true},
+    {img:"re_re4"},
+    {img:"re_village"},
+    {img:"re_requiem"},
+    {img:"re_7"},
+    {img:"re_6"},
+    {img:"re_5"},
+    {img:"re_3"},
+    {img:"re_2"},
+    {img:"re_1"},
+    {img:"re_0"},
+    {img:"re_sepways"},
+    {img:"re_veronica"},
+    {img:"re_veronica2"}
+  ],
+  cp:[
+    {img:"cp_main", main:true},
+    {img:"cp_johnny"},
+    {img:"cp_panam"},
+    {img:"cp_jackie"}
+  ],
+  rdr:[
+    {img:"rdr_main", main:true},
+    {img:"rdr_arthur"},
+    {img:"rdr_john"}
+  ],
+  witcher:[
+    {img:"witcher_main", main:true},
+    {img:"w_yennefer"},
+    {img:"w_triss"},
+    {img:"w_keira"},
+    {img:"w_baron"},
+    {img:"w_roche"},
+    {img:"w_lambert"},
+    {img:"w_hjalmar"},
+    {img:"w_dandelion"},
+    {img:"w_regis"},
+    {img:"w_olgierd"},
+    {img:"w_gaunter"}
+  ]
+};
+
+/* 子页作品文案：GAL_TXT[lang][imgKey] = {title, sub, series, desc}
+   main 作品复用首页 WORKS 文案，这里只补 16 张新图。 */
+const GAL_TXT={
+ zh:{
+    re_veronica2:{title:"代号：维罗妮卡 · 利刃", sub:"生化危机 CODE:Veronica", series:"复古刊物 · 生存恐怖", desc:"仿二〇〇〇年生存恐怖杂志的另一种封面——网点印刷、做旧折痕、咬刃的克莱尔。孤岛上的新噩梦，被装订成永不再版的特刊。"},
+  re_2:{title:"生化危机 2", sub:"生化危机 2", series:"浣熊市陷落 · 群像", desc:"一座濒临绝望的城市。里昂、克莱尔、艾达与雪莉，在 R.P.D. 警局的阴影下迎向噩梦之夜。"},
+  re_requiem:{title:"安魂曲", sub:"生化危机 Requiem", series:"暗夜疗养院 · 新章", desc:"死者不得安息，我们亦然。雾锁的疗养院与并肩的两人，把系列的恐惧推入更深的暗处。"},
+  re_village:{title:"村庄", sub:"生化危机 Village", series:"哥特村落 · 群像", desc:"每个家庭都有自己的恶魔。雪村、贵妇与高悬的米兰达——一幅哥特群像，恐惧在此延续。"},
+  re_7:{title:"生化危机 7", sub:"生化危机 7 biohazard", series:"路易斯安那 · 第一人称恐惧", desc:"恐惧回到了家。贝克一家、腐朽庄园与第一人称的窒息感——系列恐怖的重新定义。"},
+  re_6:{title:"生化危机 6", sub:"生化危机 6", series:"并肩之战 · 群像", desc:"已无希望，这是我们最后的阵地。里昂、克里斯、艾达与众人——多线交汇的末日群像。"},
+  re_5:{title:"生化危机 5", sub:"生化危机 5", series:"西非烈日 · 双人行", desc:"有些宿命，永远逃不开。克里斯与希瓦背靠背，在烈日与废墟之间并肩。"},
+  re_sepways:{title:"殊途 · 动画", sub:"生化危机 Separate Ways（艾达篇）", series:"原创动画 · 艾达·王", desc:"有些任务无关拯救，只为不留遗憾。雾色山村与回眸的艾达——一段独行者的殊途。"},
+  re_re4:{title:"生化危机 RE:4", sub:"生化危机 RE:4", series:"欧洲村落 · 群像", desc:"浣熊市的噩梦结束了，但恐惧不会终结。里昂、艾达、艾什莉与路易斯，在雾村钟楼前重聚。"},
+  re_3:{title:"生化危机 3", sub:"生化危机 3 Nemesis", series:"浣熊市陷落 · 双人行", desc:"浣熊市已被感染。吉尔与卡洛斯背靠背，在燃烧的街区间寻一条生路。"},
+  re_1:{title:"生化危机", sub:"生化危机（吉尔与克里斯）", series:"洋馆起源 · 双人行", desc:"洋馆藏着黑暗的秘密，有些应当永远埋葬。吉尔与克里斯背靠背，系列恐怖的原点。"},
+  re_0:{title:"生化危机 0", sub:"生化危机 0", series:"始源列车 · 双人行", desc:"两个陌生人，同一场噩梦。瑞贝卡与比利在午夜列车旁，揭开恶之序章。"},
+  cp_johnny:{title:"银手强尼", sub:"强尼·银手 · Samurai", series:"夜城群像 · 摇滚客", desc:"有些传奇必须落幕。荒坂塔下的反叛摇滚客——我离开这地方时，要让它比我来时更好。"},
+  re_veronica:{title:"代号：维罗妮卡", sub:"生化危机 CODE:Veronica", series:"复古刊物 · 生存恐怖",
+    desc:"仿二〇〇〇年生存恐怖杂志封面：网点印刷的面孔、做旧折痕与红黑刊头。一段孤岛上的新噩梦，被装订成一期永不再版的特刊。"},
+  cp_panam:{title:"荒原之女", sub:"帕南·帕尔默 · Aldecaldos", series:"夜城群像 · 游牧者",
+    desc:"夕照下的恶土公路与游牧车队。她说：我不需要一座城市来告诉我，我是谁——身后是家人，是族人，这就够了。"},
+  cp_jackie:{title:"兄弟情义", sub:"杰克·威尔斯 · El Coyote Cojo", series:"夜城群像 · 街头",
+    desc:"霓虹招牌下的英雄梦碎。在这座城市你得闯出名号，但只要还有家人，你就拥有了一切。"},
+  rdr_arthur:{title:"亡者更甚于生者", sub:"亚瑟·摩根", series:"边疆史诗 · 救赎",
+    desc:"月夜铁轨，火车迎面而来。我把所有的都给了你——我们更像幽魂而非活人，世界不会记得我们，但有时，那也就够了。"},
+  rdr_john:{title:"过往不肯放手", sub:"约翰·马斯顿", series:"边疆史诗 · 重生",
+    desc:"金色黄昏里的农庄与远山。我想把过去留在身后，过安稳日子、做个更好的人——可在这片荒野，过去从不轻易忘记。"},
+  w_yennefer:{title:"凡格堡的叶奈法", sub:"叶奈法 · 凡格堡", series:"北方群像 · 法师",
+    desc:"风雪孤堡前的黑发女术士。魔法是混沌、是艺术、也是科学——正是它把怪物挡在门外，没有它，我们早已灭亡。"},
+  w_triss:{title:"马里波的特莉丝", sub:"特莉丝·梅莉葛德 · 马里波", series:"北方群像 · 法师",
+    desc:"灯火璀璨的诺维格瑞夜港。有时候，善良才是最勇敢的魔法。"},
+  w_keira:{title:"凯拉·梅兹", sub:"凯拉·梅兹", series:"北方群像 · 法师",
+    desc:"烛火与药剂环绕的林中小屋。未来从非注定——它由我们的每个选择、每次冒险、每份甘愿承受的牺牲，一点点塑成。"},
+  w_baron:{title:"血腥男爵", sub:"菲利普·斯特伦格", series:"北方群像 · 维伦",
+    desc:"绞刑架与寒鸦笼罩的维伦泥沼。我失去过好人、善人、正派人——剩下的只有伤疤与羞愧，于是我酗酒、我暴怒，紧紧攥住仅存之物。"},
+  w_roche:{title:"泰莫利亚的维尔诺·罗契", sub:"维尔诺·罗契 · 蓝衣铁卫", series:"北方群像 · 军旅",
+    desc:"军营篝火旁的蓝衣铁卫。弟兄们为蓝衣铁卫、为泰莫利亚而死——我们也将为他们而活，因为那正是我们而战的理由。"},
+  w_lambert:{title:"凯尔莫罕的兰伯特与埃斯克尔", sub:"兰伯特 & 埃斯克尔 · 凯尔莫罕", series:"北方群像 · 狼学派",
+    desc:"风雪要塞下的两位狼学派猎魔人。突变、试炼、鲜血与失去——到头来，唯有道路长存。"},
+  w_hjalmar:{title:"史凯利杰的希雅尔玛与凯瑞丝", sub:"希雅尔玛 & 凯瑞丝 · 史凯利杰", series:"北方群像 · 海岛",
+    desc:"惊涛与长船环绕的史凯利杰。我们是史凯利杰人，不向国王跪、不向神明跪，只臣服于大海与荣耀。"},
+  w_dandelion:{title:"北方的丹德里恩与佐尔坦", sub:"丹德里恩 & 佐尔坦", series:"北方群像 · 旅伴",
+    desc:"翠鸟客栈暖光下的诗人与矮人。没有冒险的人生，就像没有鲁特琴的歌谣——比起满屋喝彩，我宁愿要一个真朋友。"},
+  w_regis:{title:"雷吉斯", sub:"雷吉斯 · 血与酒", series:"陶森特 · 血与酒",
+    desc:"月下葡萄园与远处城堡。我们是怪物，这一点别忘了——可这并不意味着，我们做不出善举。"},
+  w_olgierd:{title:"欧吉尔德·冯·艾佛瑞克", sub:"欧吉尔德 · 石之心", series:"石之心 · 永生",
+    desc:"暴雨豪宅与燃烧的红玫瑰。永生是一种诅咒，而非馈赠。"},
+  w_gaunter:{title:"镜子大师 高特·欧迪姆", sub:"高特·欧迪姆 · 石之心", series:"石之心 · 契约",
+    desc:"七猫旅店外的岔路与骷髅。每一桩契约，都有它的代价。"}
+ },
+ en:{
+    re_veronica2:{title:"CODE: Veronica · Blade", sub:"Resident Evil CODE:Veronica", series:"Retro Pulp · Survival Horror", desc:"An alternate 2000-era horror-magazine cover — halftone print, worn creases, Claire with a blade between her teeth. A new nightmare on a remote island, never reprinted."},
+  re_2:{title:"惡靈古堡 2", sub:"惡靈古堡 2", series:"浣熊市陷落 · 群像", desc:"一座瀕臨絕望的城市。里昂、克蕾兒、艾達與雪莉，在 R.P.D. 警局的陰影下迎向夢魘之夜。"},
+  re_requiem:{title:"Requiem", sub:"Resident Evil Requiem", series:"Sanatorium · New Chapter", desc:"The dead don't rest. Neither do we. A fog-bound sanatorium and two figures side by side push the series' dread into deeper dark."},
+  re_village:{title:"Village", sub:"Resident Evil Village", series:"Gothic Village · Ensemble", desc:"Every family has its demons. A snowbound village, the Lady, and Miranda enthroned above — a gothic ensemble where fear survives."},
+  re_7:{title:"Resident Evil 7", sub:"Resident Evil 7 biohazard", series:"Louisiana · First-Person Dread", desc:"Fear comes home. The Baker family, a rotting estate, and first-person claustrophobia — survival horror redefined."},
+  re_6:{title:"Resident Evil 6", sub:"Resident Evil 6", series:"Last Stand · Ensemble", desc:"No hope left — this is our last stand. Leon, Chris, Ada and the rest, in an apocalyptic ensemble where every thread converges."},
+  re_5:{title:"Resident Evil 5", sub:"Resident Evil 5", series:"Scorched West Africa · Duo", desc:"Some destinies are never escaped. Chris and Sheva, back to back, between blazing sun and ruin."},
+  re_sepways:{title:"Separate Ways · Film", sub:"Resident Evil Separate Ways (Ada)", series:"Original Animation · Ada Wong", desc:"Some missions aren't about saving — they're about leaving nothing behind. A misted hillside village and Ada glancing back: the loner's separate way."},
+  re_re4:{title:"Resident Evil RE:4", sub:"Resident Evil RE:4", series:"European Village · Ensemble", desc:"The Raccoon City nightmare ended — but the fear never will. Leon, Ada, Ashley and Luis reunited before the misted village belltower."},
+  re_3:{title:"Resident Evil 3", sub:"Resident Evil 3 Nemesis", series:"Raccoon City Falls · Duo", desc:"Raccoon City is infected. Jill and Carlos, back to back, seeking a way out through the burning streets."},
+  re_1:{title:"Resident Evil", sub:"Resident Evil (Jill & Chris)", series:"Mansion Origins · Duo", desc:"The mansion holds dark secrets — some should stay buried. Jill and Chris, back to back, where the series' horror began."},
+  re_0:{title:"Resident Evil 0", sub:"Resident Evil 0", series:"Origin Train · Duo", desc:"Two strangers, one nightmare. Rebecca and Billy beside the midnight Ecliptic Express, where the evil prologue unfolds."},
+  cp_johnny:{title:"Johnny Silverhand", sub:"Johnny Silverhand · Samurai", series:"Night City · Rockerboy", desc:"Some legacies have to end. The rebel rockerboy beneath the Arasaka tower — I'm leaving this place better than I found it."},
+  re_veronica:{title:"CODE: Veronica", sub:"Resident Evil CODE:Veronica", series:"Retro Pulp · Survival Horror",
+    desc:"Styled as a 2000-era survival-horror magazine cover: halftone face, worn creases, red-and-black masthead. A new nightmare on a remote island, bound as a special issue never reprinted."},
+  cp_panam:{title:"Daughter of the Badlands", sub:"Panam Palmer · Aldecaldos", series:"Night City · Nomad",
+    desc:"Badland highways and a nomad convoy at dusk. She doesn't need a city to tell her who she is — she's got her family, her people, and that's enough."},
+  cp_jackie:{title:"Family Is Everything", sub:"Jackie Welles · El Coyote Cojo", series:"Night City · Streets",
+    desc:"A hero's dream under neon. In this city you've got to make a name — but if you've got family, you've got everything."},
+  rdr_arthur:{title:"More Ghosts Than People", sub:"Arthur Morgan", series:"Frontier · Redemption",
+    desc:"Moonlit tracks, a train bearing down. I gave you all I had — we're more ghosts than people, and the world won't remember us, but sometimes that's enough."},
+  rdr_john:{title:"The Past Don't Forget", sub:"John Marston", series:"Frontier · Rebirth",
+    desc:"A homestead at golden dusk. I'm trying to leave the past behind, live quiet, be a better man — but out here, the past don't forget so easy."},
+  w_yennefer:{title:"Yennefer of Vengerberg", sub:"Yennefer · Vengerberg", series:"The North · Sorceress",
+    desc:"The raven-haired sorceress before a storm-lashed keep. Magic is chaos, art and science — the very thing that keeps the monsters at bay."},
+  w_triss:{title:"Triss Merigold of Maribor", sub:"Triss Merigold · Maribor", series:"The North · Sorceress",
+    desc:"The glittering night harbor of Novigrad. Sometimes kindness is the bravest magic of all."},
+  w_keira:{title:"Keira Metz", sub:"Keira Metz", series:"The North · Sorceress",
+    desc:"A woodland cottage ringed with candles and elixirs. The future is never set in stone — we shape it with every choice, every risk, every sacrifice we endure."},
+  w_baron:{title:"The Bloody Baron", sub:"Philip Strenger", series:"The North · Velen",
+    desc:"The gallows and crows of the Velen mire. I've lost good folk, kind folk — and what remains is scars and shame, so I drink, I rage, and I hold on to what's left."},
+  w_roche:{title:"Vernon Roche of Temeria", sub:"Vernon Roche · Blue Stripes", series:"The North · War",
+    desc:"The Blue Stripes commander by the campfire. They died for the Stripes and for Temeria — we'll live for them too, because that's what we fight for."},
+  w_lambert:{title:"Lambert & Eskel of Kaer Morhen", sub:"Lambert & Eskel · Kaer Morhen", series:"The North · School of the Wolf",
+    desc:"Two Wolf-School witchers beneath the snowbound fortress. Mutations, trials, blood and loss — in the end, only the path remains."},
+  w_hjalmar:{title:"Hjalmar & Cerys of Skellige", sub:"Hjalmar & Cerys · Skellige", series:"The North · Isles",
+    desc:"Skellige amid surf and longships. We are Skellige — we kneel to no king and no god, only to the sea and to glory."},
+  w_dandelion:{title:"Dandelion & Zoltan of the North", sub:"Dandelion & Zoltan", series:"The North · Companions",
+    desc:"A poet and a dwarf in the warm light of the Kingfisher Inn. A life without adventure is a song without a lute — better one true friend than a room full of cheers."},
+  w_regis:{title:"Regis", sub:"Regis · Blood and Wine", series:"Toussaint · Blood and Wine",
+    desc:"A moonlit vineyard below a distant castle. We are monsters, lest we forget it — but that does not mean we cannot do good."},
+  w_olgierd:{title:"Olgierd von Everec", sub:"Olgierd · Hearts of Stone", series:"Hearts of Stone · Immortality",
+    desc:"A storm-lashed manor and a burning rose. Immortality is a curse, not a gift."},
+  w_gaunter:{title:"Master Mirror, Gaunter O'Dimm", sub:"Gaunter O'Dimm · Hearts of Stone", series:"Hearts of Stone · The Pact",
+    desc:"A crossroads and a skull outside the Seven Cats Inn. Every pact has its price."}
+ },
+ tw:{
+    re_veronica2:{title:"代號：維羅妮卡 · 利刃", sub:"惡靈古堡 CODE:Veronica", series:"復古刊物 · 生存恐怖", desc:"仿二〇〇〇年生存恐怖雜誌的另一種封面——網點印刷、做舊摺痕、咬刃的克蕾兒。孤島上的新夢魘，被裝訂成永不再版的特刊。"},
+  re_2:{title:"Resident Evil 2", sub:"Resident Evil 2", series:"Raccoon City Falls · Ensemble", desc:"A city on the brink of despair. Leon, Claire, Ada and Sherry face the nightmare night beneath the shadow of the R.P.D."},
+  re_requiem:{title:"安魂曲", sub:"惡靈古堡 Requiem", series:"暗夜療養院 · 新章", desc:"死者不得安息，我們亦然。霧鎖的療養院與並肩的兩人，把系列的恐懼推入更深的暗處。"},
+  re_village:{title:"村莊", sub:"惡靈古堡 Village", series:"哥德村落 · 群像", desc:"每個家庭都有自己的惡魔。雪村、貴婦與高懸的米蘭達——一幅哥德群像，恐懼於此延續。"},
+  re_7:{title:"惡靈古堡 7", sub:"惡靈古堡 7 biohazard", series:"路易斯安那 · 第一人稱恐懼", desc:"恐懼回到了家。貝克一家、腐朽莊園與第一人稱的窒息感——系列恐怖的重新定義。"},
+  re_6:{title:"惡靈古堡 6", sub:"惡靈古堡 6", series:"並肩之戰 · 群像", desc:"已無希望，這是我們最後的陣地。里昂、克里斯、艾達與眾人——多線交匯的末日群像。"},
+  re_5:{title:"惡靈古堡 5", sub:"惡靈古堡 5", series:"西非烈日 · 雙人行", desc:"有些宿命，永遠逃不開。克里斯與希瓦背靠背，在烈日與廢墟之間並肩。"},
+  re_sepways:{title:"殊途 · 動畫", sub:"惡靈古堡 Separate Ways（艾達篇）", series:"原創動畫 · 艾達·王", desc:"有些任務無關拯救，只為不留遺憾。霧色山村與回眸的艾達——一段獨行者的殊途。"},
+  re_re4:{title:"惡靈古堡 RE:4", sub:"惡靈古堡 RE:4", series:"歐洲村落 · 群像", desc:"浣熊市的夢魘結束了，但恐懼不會終結。里昂、艾達、艾許莉與路易斯，在霧村鐘樓前重聚。"},
+  re_3:{title:"惡靈古堡 3", sub:"惡靈古堡 3 Nemesis", series:"浣熊市陷落 · 雙人行", desc:"浣熊市已被感染。吉爾與卡洛斯背靠背，在燃燒的街區間尋一條生路。"},
+  re_1:{title:"惡靈古堡", sub:"惡靈古堡（吉爾與克里斯）", series:"洋館起源 · 雙人行", desc:"洋館藏著黑暗的祕密，有些應當永遠埋葬。吉爾與克里斯背靠背，系列恐怖的原點。"},
+  re_0:{title:"惡靈古堡 0", sub:"惡靈古堡 0", series:"始源列車 · 雙人行", desc:"兩個陌生人，同一場夢魘。瑞貝卡與比利在午夜列車旁，揭開惡之序章。"},
+  cp_johnny:{title:"銀手強尼", sub:"強尼·銀手 · Samurai", series:"夜城群像 · 搖滾客", desc:"有些傳奇必須落幕。荒坂塔下的反叛搖滾客——我離開這地方時，要讓它比我來時更好。"},
+  re_veronica:{title:"代號：維羅妮卡", sub:"惡靈古堡 CODE:Veronica", series:"復古刊物 · 生存恐怖",
+    desc:"仿二〇〇〇年生存恐怖雜誌封面：網點印刷的面孔、做舊摺痕與紅黑刊頭。孤島上的新夢魘，被裝訂成一期永不再版的特刊。"},
+  cp_panam:{title:"荒原之女", sub:"帕南·帕爾默 · Aldecaldos", series:"夜城群像 · 遊牧者",
+    desc:"夕照下的惡土公路與遊牧車隊。她說：我不需要一座城市告訴我，我是誰——身後是家人，是族人，這就夠了。"},
+  cp_jackie:{title:"兄弟情義", sub:"傑克·威爾斯 · El Coyote Cojo", series:"夜城群像 · 街頭",
+    desc:"霓虹招牌下的英雄夢碎。在這座城市你得闖出名號，但只要還有家人，你就擁有了一切。"},
+  rdr_arthur:{title:"亡者更勝生者", sub:"亞瑟·摩根", series:"邊疆史詩 · 救贖",
+    desc:"月夜鐵軌，火車迎面而來。我把所有的都給了你——我們更像幽魂而非活人，世界不會記得我們，但有時，那也就夠了。"},
+  rdr_john:{title:"過往不肯放手", sub:"約翰·馬斯頓", series:"邊疆史詩 · 重生",
+    desc:"金色黃昏裡的農莊與遠山。我想把過去留在身後，過安穩日子、做個更好的人——可在這片荒野，過去從不輕易忘記。"},
+  w_yennefer:{title:"凡格堡的葉妮芙", sub:"葉妮芙 · 凡格堡", series:"北方群像 · 法師",
+    desc:"風雪孤堡前的黑髮女術士。魔法是混沌、是藝術、也是科學——正是它把怪物擋在門外，沒有它，我們早已滅亡。"},
+  w_triss:{title:"馬里波的特莉絲", sub:"特莉絲·梅莉葛德 · 馬里波", series:"北方群像 · 法師",
+    desc:"燈火璀璨的諾維格瑞夜港。有時候，善良才是最勇敢的魔法。"},
+  w_keira:{title:"凱拉·梅茲", sub:"凱拉·梅茲", series:"北方群像 · 法師",
+    desc:"燭火與藥劑環繞的林中小屋。未來從非注定——它由我們的每個選擇、每次冒險、每份甘願承受的犧牲，一點點塑成。"},
+  w_baron:{title:"血腥男爵", sub:"菲利普·斯特倫格", series:"北方群像 · 威倫",
+    desc:"絞刑架與寒鴉籠罩的威倫泥沼。我失去過好人、善人、正派人——剩下的只有傷疤與羞愧，於是我酗酒、我暴怒，緊緊攥住僅存之物。"},
+  w_roche:{title:"泰莫利亞的維爾諾·羅契", sub:"維爾諾·羅契 · 藍衣鐵衛", series:"北方群像 · 軍旅",
+    desc:"軍營篝火旁的藍衣鐵衛。弟兄們為藍衣鐵衛、為泰莫利亞而死——我們也將為他們而活，因為那正是我們而戰的理由。"},
+  w_lambert:{title:"凱爾莫罕的蘭伯特與埃斯克爾", sub:"蘭伯特 & 埃斯克爾 · 凱爾莫罕", series:"北方群像 · 狼學派",
+    desc:"風雪要塞下的兩位狼學派獵魔士。突變、試煉、鮮血與失去——到頭來，唯有道路長存。"},
+  w_hjalmar:{title:"史凱利傑的希雅爾瑪與凱瑞絲", sub:"希雅爾瑪 & 凱瑞絲 · 史凱利傑", series:"北方群像 · 海島",
+    desc:"驚濤與長船環繞的史凱利傑。我們是史凱利傑人，不向國王跪、不向神明跪，只臣服於大海與榮耀。"},
+  w_dandelion:{title:"北方的丹德里恩與佐爾坦", sub:"丹德里恩 & 佐爾坦", series:"北方群像 · 旅伴",
+    desc:"翠鳥客棧暖光下的詩人與矮人。沒有冒險的人生，就像沒有魯特琴的歌謠——比起滿屋喝采，我寧願要一個真朋友。"},
+  w_regis:{title:"雷吉斯", sub:"雷吉斯 · 血與酒", series:"陶森特 · 血與酒",
+    desc:"月下葡萄園與遠處城堡。我們是怪物，這一點別忘了——可這並不意味著，我們做不出善舉。"},
+  w_olgierd:{title:"歐吉爾德·馮·艾佛瑞克", sub:"歐吉爾德 · 石之心", series:"石之心 · 永生",
+    desc:"暴雨豪宅與燃燒的紅玫瑰。永生是一種詛咒，而非饋贈。"},
+  w_gaunter:{title:"鏡子大師 高特·歐迪姆", sub:"高特·歐迪姆 · 石之心", series:"石之心 · 契約",
+    desc:"七貓旅店外的岔路與骷髏。每一樁契約，都有它的代價。"}
+ },
+ fr:{
+    re_veronica2:{title:"CODE : Veronica · Lame", sub:"Resident Evil CODE:Veronica", series:"Pulp rétro · Survival horror", desc:"Une autre couverture façon magazine d'horreur de l'an 2000 — trame, plis usés, Claire la lame entre les dents. Un nouveau cauchemar insulaire, jamais réédité."},
+  re_2:{title:"Resident Evil 2", sub:"Resident Evil 2", series:"Chute de Raccoon City · Ensemble", desc:"Une ville au bord du désespoir. Leon, Claire, Ada et Sherry affrontent la nuit cauchemardesque sous l'ombre du R.P.D."},
+  re_requiem:{title:"Requiem", sub:"Resident Evil Requiem", series:"Sanatorium · Nouveau chapitre", desc:"Les morts ne reposent pas. Nous non plus. Un sanatorium noyé de brume et deux silhouettes côte à côte enfoncent l'effroi de la série plus loin dans le noir."},
+  re_village:{title:"Village", sub:"Resident Evil Village", series:"Village gothique · Ensemble", desc:"Chaque famille a ses démons. Un village sous la neige, la Dame, et Miranda trônant au-dessus — un tableau gothique où la peur survit."},
+  re_7:{title:"Resident Evil 7", sub:"Resident Evil 7 biohazard", series:"Louisiane · Effroi à la première personne", desc:"La peur rentre à la maison. La famille Baker, un manoir pourrissant et une claustrophobie à la première personne — le survival horror redéfini."},
+  re_6:{title:"Resident Evil 6", sub:"Resident Evil 6", series:"Dernier rempart · Ensemble", desc:"Plus aucun espoir — c'est notre dernier rempart. Leon, Chris, Ada et les autres, dans un tableau apocalyptique où tous les fils se rejoignent."},
+  re_5:{title:"Resident Evil 5", sub:"Resident Evil 5", series:"Afrique de l'Ouest brûlée · Duo", desc:"Certains destins ne s'esquivent jamais. Chris et Sheva, dos à dos, entre soleil ardent et ruines."},
+  re_sepways:{title:"Voies séparées · Film", sub:"Resident Evil Separate Ways (Ada)", series:"Animation originale · Ada Wong", desc:"Certaines missions ne visent pas à sauver — mais à ne rien laisser derrière. Un village brumeux et Ada se retournant : la voie solitaire."},
+  re_re4:{title:"Resident Evil RE:4", sub:"Resident Evil RE:4", series:"Village européen · Ensemble", desc:"Le cauchemar de Raccoon City est fini — mais la peur, jamais. Leon, Ada, Ashley et Luis réunis devant le clocher du village brumeux."},
+  re_3:{title:"Resident Evil 3", sub:"Resident Evil 3 Nemesis", series:"Chute de Raccoon City · Duo", desc:"Raccoon City est infectée. Jill et Carlos, dos à dos, cherchant une issue à travers les rues en flammes."},
+  re_1:{title:"Resident Evil", sub:"Resident Evil (Jill & Chris)", series:"Origines du manoir · Duo", desc:"Le manoir cache de sombres secrets — certains devraient rester enfouis. Jill et Chris, dos à dos, là où l'horreur de la série a commencé."},
+  re_0:{title:"Resident Evil 0", sub:"Resident Evil 0", series:"Train des origines · Duo", desc:"Deux inconnus, un même cauchemar. Rebecca et Billy près de l'Ecliptic Express de minuit, où s'ouvre le prologue du mal."},
+  cp_johnny:{title:"Johnny Silverhand", sub:"Johnny Silverhand · Samurai", series:"Night City · Rockerboy", desc:"Certains héritages doivent finir. Le rockerboy rebelle au pied de la tour Arasaka — je quitte cet endroit meilleur que je l'ai trouvé."},
+  re_veronica:{title:"CODE : Veronica", sub:"Resident Evil CODE:Veronica", series:"Pulp rétro · Survival horror",
+    desc:"Maquette de magazine d'horreur de l'an 2000 : visage tramé, plis usés, bandeau rouge et noir. Un nouveau cauchemar sur une île isolée, relié comme un numéro jamais réédité."},
+  cp_panam:{title:"Fille des Badlands", sub:"Panam Palmer · Aldecaldos", series:"Night City · Nomade",
+    desc:"Routes des Badlands et convoi nomade au crépuscule. Elle n'a pas besoin d'une ville pour savoir qui elle est : sa famille, les siens — cela suffit."},
+  cp_jackie:{title:"La famille avant tout", sub:"Jackie Welles · El Coyote Cojo", series:"Night City · Rue",
+    desc:"Un rêve de héros sous le néon. Dans cette ville, il faut se faire un nom — mais avec une famille, on a déjà tout."},
+  rdr_arthur:{title:"Plus fantômes qu'hommes", sub:"Arthur Morgan", series:"Frontière · Rédemption",
+    desc:"Rails sous la lune, un train fonce. Je t'ai tout donné — nous sommes plus fantômes qu'hommes, le monde nous oubliera, mais parfois cela suffit."},
+  rdr_john:{title:"Le passé n'oublie pas", sub:"John Marston", series:"Frontière · Renaissance",
+    desc:"Une ferme au crépuscule doré. J'essaie de laisser le passé derrière moi, de vivre tranquille — mais ici, le passé n'oublie pas si vite."},
+  w_yennefer:{title:"Yennefer de Vengerberg", sub:"Yennefer · Vengerberg", series:"Le Nord · Magicienne",
+    desc:"La magicienne aux cheveux noirs devant un donjon battu par la tempête. La magie est chaos, art et science — c'est elle qui tient les monstres à distance."},
+  w_triss:{title:"Triss Merigold de Maribor", sub:"Triss Merigold · Maribor", series:"Le Nord · Magicienne",
+    desc:"Le port nocturne et scintillant de Novigrad. Parfois, la bonté est la plus courageuse des magies."},
+  w_keira:{title:"Keira Metz", sub:"Keira Metz", series:"Le Nord · Magicienne",
+    desc:"Une chaumière cernée de bougies et d'élixirs. L'avenir n'est jamais figé — on le façonne par chaque choix, chaque risque, chaque sacrifice consenti."},
+  w_baron:{title:"Le Baron Sanglant", sub:"Philip Strenger", series:"Le Nord · Velen",
+    desc:"Les gibets et les corbeaux des marais de Velen. J'ai perdu des gens bien — ne restent que cicatrices et honte, alors je bois, je rage, et je m'accroche à ce qui reste."},
+  w_roche:{title:"Vernon Roche de Témérie", sub:"Vernon Roche · Bandes Bleues", series:"Le Nord · Guerre",
+    desc:"Le chef des Bandes Bleues près du feu. Ils sont morts pour les Bandes et pour la Témérie — nous vivrons pour eux, car c'est notre combat."},
+  w_lambert:{title:"Lambert & Eskel de Kaer Morhen", sub:"Lambert & Eskel · Kaer Morhen", series:"Le Nord · École du Loup",
+    desc:"Deux sorceleurs de l'École du Loup sous la forteresse enneigée. Mutations, épreuves, sang et pertes — à la fin, seul le chemin demeure."},
+  w_hjalmar:{title:"Hjalmar & Cerys de Skellige", sub:"Hjalmar & Cerys · Skellige", series:"Le Nord · Îles",
+    desc:"Skellige parmi l'écume et les drakkars. Nous sommes de Skellige — nous ne plions ni devant les rois ni devant les dieux, seulement devant la mer et la gloire."},
+  w_dandelion:{title:"Jaskier & Zoltan du Nord", sub:"Jaskier & Zoltan", series:"Le Nord · Compagnons",
+    desc:"Un poète et un nain dans la lumière chaude du Martin-pêcheur. Une vie sans aventure est une chanson sans luth — mieux vaut un vrai ami qu'une salle pleine d'acclamations."},
+  w_regis:{title:"Regis", sub:"Regis · Blood and Wine", series:"Toussaint · Blood and Wine",
+    desc:"Un vignoble sous la lune, un château au loin. Nous sommes des monstres, ne l'oublions pas — mais cela ne nous empêche pas de faire le bien."},
+  w_olgierd:{title:"Olgierd von Everec", sub:"Olgierd · Hearts of Stone", series:"Hearts of Stone · Immortalité",
+    desc:"Un manoir sous l'orage, une rose en flammes. L'immortalité est une malédiction, pas un cadeau."},
+  w_gaunter:{title:"Maître Miroir, Gaunter O'Dimm", sub:"Gaunter O'Dimm · Hearts of Stone", series:"Hearts of Stone · Le Pacte",
+    desc:"Un carrefour et un crâne devant l'auberge des Sept Chats. Tout pacte a son prix."}
+ },
+ es:{
+    re_veronica2:{title:"CODE: Veronica · Filo", sub:"Resident Evil CODE:Veronica", series:"Pulp retro · Survival horror", desc:"Una portada alternativa estilo revista de terror del 2000 — semitono, pliegues gastados, Claire con el filo entre los dientes. Una nueva pesadilla isleña, jamás reeditada."},
+  re_2:{title:"Resident Evil 2", sub:"Resident Evil 2", series:"Caída de Raccoon City · Coral", desc:"Una ciudad al borde de la desesperación. Leon, Claire, Ada y Sherry enfrentan la noche de pesadilla bajo la sombra del R.P.D."},
+  re_requiem:{title:"Réquiem", sub:"Resident Evil Requiem", series:"Sanatorio · Nuevo capítulo", desc:"Los muertos no descansan. Nosotros tampoco. Un sanatorio entre la niebla y dos figuras hombro con hombro llevan el terror de la saga a una oscuridad más honda."},
+  re_village:{title:"Village", sub:"Resident Evil Village", series:"Aldea gótica · Coral", desc:"Toda familia tiene sus demonios. Una aldea nevada, la Dama y Miranda entronizada arriba — un coro gótico donde el miedo sobrevive."},
+  re_7:{title:"Resident Evil 7", sub:"Resident Evil 7 biohazard", series:"Luisiana · Terror en primera persona", desc:"El miedo vuelve a casa. La familia Baker, una mansión podrida y la claustrofobia en primera persona — el survival horror redefinido."},
+  re_6:{title:"Resident Evil 6", sub:"Resident Evil 6", series:"Última resistencia · Coral", desc:"No queda esperanza — esta es nuestra última resistencia. Leon, Chris, Ada y los demás, en un coro apocalíptico donde todos los hilos convergen."},
+  re_5:{title:"Resident Evil 5", sub:"Resident Evil 5", series:"África Occidental abrasada · Dúo", desc:"Hay destinos de los que nunca se escapa. Chris y Sheva, espalda con espalda, entre el sol abrasador y la ruina."},
+  re_sepways:{title:"Caminos separados · Film", sub:"Resident Evil Separate Ways (Ada)", series:"Animación original · Ada Wong", desc:"Algunas misiones no van de salvar — van de no dejar nada atrás. Una aldea entre la niebla y Ada mirando atrás: el camino del solitario."},
+  re_re4:{title:"Resident Evil RE:4", sub:"Resident Evil RE:4", series:"Aldea europea · Coral", desc:"La pesadilla de Raccoon City terminó — pero el miedo nunca lo hará. Leon, Ada, Ashley y Luis reunidos ante el campanario de la aldea entre niebla."},
+  re_3:{title:"Resident Evil 3", sub:"Resident Evil 3 Nemesis", series:"Caída de Raccoon City · Dúo", desc:"Raccoon City está infectada. Jill y Carlos, espalda con espalda, buscando una salida entre las calles en llamas."},
+  re_1:{title:"Resident Evil", sub:"Resident Evil (Jill y Chris)", series:"Orígenes en la mansión · Dúo", desc:"La mansión guarda oscuros secretos — algunos deberían seguir enterrados. Jill y Chris, espalda con espalda, donde nació el terror de la saga."},
+  re_0:{title:"Resident Evil 0", sub:"Resident Evil 0", series:"Tren del origen · Dúo", desc:"Dos desconocidos, una misma pesadilla. Rebecca y Billy junto al Ecliptic Express de medianoche, donde se abre el prólogo del mal."},
+  cp_johnny:{title:"Johnny Silverhand", sub:"Johnny Silverhand · Samurai", series:"Night City · Rockerboy", desc:"Algunos legados deben terminar. El rockero rebelde bajo la torre Arasaka — dejo este lugar mejor de como lo encontré."},
+  re_veronica:{title:"CODE: Veronica", sub:"Resident Evil CODE:Veronica", series:"Pulp retro · Survival horror",
+    desc:"Maquetada como una revista de terror del año 2000: rostro en semitono, pliegues gastados, cabecera roja y negra. Una nueva pesadilla en una isla remota, encuadernada como un número jamás reeditado."},
+  cp_panam:{title:"Hija de los Yermos", sub:"Panam Palmer · Aldecaldos", series:"Night City · Nómada",
+    desc:"Carreteras del yermo y una caravana nómada al atardecer. No necesita una ciudad para saber quién es: tiene a su familia, a su gente, y con eso basta."},
+  cp_jackie:{title:"La familia lo es todo", sub:"Jackie Welles · El Coyote Cojo", series:"Night City · Calle",
+    desc:"Un sueño de héroe bajo el neón. En esta ciudad hay que hacerse un nombre — pero si tienes familia, lo tienes todo."},
+  rdr_arthur:{title:"Más fantasmas que personas", sub:"Arthur Morgan", series:"Frontera · Redención",
+    desc:"Vías a la luz de la luna, un tren que se acerca. Te di todo lo que tenía — somos más fantasmas que personas, el mundo no nos recordará, pero a veces con eso basta."},
+  rdr_john:{title:"El pasado no olvida", sub:"John Marston", series:"Frontera · Renacer",
+    desc:"Una granja al atardecer dorado. Intento dejar atrás el pasado, vivir tranquilo, ser mejor hombre — pero aquí fuera, el pasado no olvida tan fácil."},
+  w_yennefer:{title:"Yennefer de Vengerberg", sub:"Yennefer · Vengerberg", series:"El Norte · Hechicera",
+    desc:"La hechicera de cabello negro ante un torreón azotado por la tormenta. La magia es caos, arte y ciencia — lo que mantiene a raya a los monstruos."},
+  w_triss:{title:"Triss Merigold de Maribor", sub:"Triss Merigold · Maribor", series:"El Norte · Hechicera",
+    desc:"El puerto nocturno y reluciente de Novigrado. A veces, la bondad es la magia más valiente de todas."},
+  w_keira:{title:"Keira Metz", sub:"Keira Metz", series:"El Norte · Hechicera",
+    desc:"Una cabaña en el bosque rodeada de velas y elixires. El futuro nunca está escrito — lo moldeamos con cada elección, cada riesgo, cada sacrificio que soportamos."},
+  w_baron:{title:"El Barón Sanguinario", sub:"Philip Strenger", series:"El Norte · Velen",
+    desc:"Las horcas y los cuervos de la ciénaga de Velen. He perdido a buena gente — solo quedan cicatrices y vergüenza, así que bebo, rabio y me aferro a lo que queda."},
+  w_roche:{title:"Vernon Roche de Temeria", sub:"Vernon Roche · Bandas Azules", series:"El Norte · Guerra",
+    desc:"El comandante de las Bandas Azules junto al fuego. Murieron por las Bandas y por Temeria — viviremos por ellos, porque es aquello por lo que luchamos."},
+  w_lambert:{title:"Lambert y Eskel de Kaer Morhen", sub:"Lambert y Eskel · Kaer Morhen", series:"El Norte · Escuela del Lobo",
+    desc:"Dos brujos de la Escuela del Lobo bajo la fortaleza nevada. Mutaciones, pruebas, sangre y pérdida — al final, solo queda el camino."},
+  w_hjalmar:{title:"Hjalmar y Cerys de Skellige", sub:"Hjalmar y Cerys · Skellige", series:"El Norte · Islas",
+    desc:"Skellige entre el oleaje y los drakkar. Somos de Skellige — no nos arrodillamos ante reyes ni dioses, solo ante el mar y la gloria."},
+  w_dandelion:{title:"Jaskier y Zoltan del Norte", sub:"Jaskier y Zoltan", series:"El Norte · Compañeros",
+    desc:"Un poeta y un enano a la cálida luz del Martín Pescador. Una vida sin aventura es una canción sin laúd — mejor un amigo verdadero que una sala llena de vítores."},
+  w_regis:{title:"Regis", sub:"Regis · Blood and Wine", series:"Toussaint · Blood and Wine",
+    desc:"Un viñedo bajo la luna, un castillo a lo lejos. Somos monstruos, no lo olvidemos — pero eso no significa que no podamos hacer el bien."},
+  w_olgierd:{title:"Olgierd von Everec", sub:"Olgierd · Hearts of Stone", series:"Hearts of Stone · Inmortalidad",
+    desc:"Una mansión bajo la tormenta, una rosa en llamas. La inmortalidad es una maldición, no un regalo."},
+  w_gaunter:{title:"Maestro Espejo, Gaunter O'Dimm", sub:"Gaunter O'Dimm · Hearts of Stone", series:"Hearts of Stone · El Pacto",
+    desc:"Un cruce de caminos y una calavera ante la posada de los Siete Gatos. Todo pacto tiene su precio."}
+ },
+ pt:{
+    re_veronica2:{title:"CODE: Veronica · Lâmina", sub:"Resident Evil CODE:Veronica", series:"Pulp retrô · Survival horror", desc:"Uma capa alternativa em estilo revista de terror dos anos 2000 — meio-tom, vincos gastos, Claire com a lâmina nos dentes. Um novo pesadelo numa ilha, jamais reimpresso."},
+  re_2:{title:"Resident Evil 2", sub:"Resident Evil 2", series:"Queda de Raccoon City · Conjunto", desc:"Uma cidade à beira do desespero. Leon, Claire, Ada e Sherry enfrentam a noite de pesadelo sob a sombra do R.P.D."},
+  re_requiem:{title:"Réquiem", sub:"Resident Evil Requiem", series:"Sanatório · Novo capítulo", desc:"Os mortos não descansam. Nós também não. Um sanatório tomado pela névoa e duas figuras lado a lado levam o terror da série a um breu ainda mais profundo."},
+  re_village:{title:"Village", sub:"Resident Evil Village", series:"Vila gótica · Conjunto", desc:"Toda família tem seus demônios. Uma vila na neve, a Senhora e Miranda no alto — um conjunto gótico onde o medo sobrevive."},
+  re_7:{title:"Resident Evil 7", sub:"Resident Evil 7 biohazard", series:"Louisiana · Terror em primeira pessoa", desc:"O medo volta para casa. A família Baker, um casarão apodrecido e a claustrofobia em primeira pessoa — o survival horror redefinido."},
+  re_6:{title:"Resident Evil 6", sub:"Resident Evil 6", series:"Último bastião · Conjunto", desc:"Não há esperança — este é nosso último bastião. Leon, Chris, Ada e os demais, num conjunto apocalíptico onde todos os fios se encontram."},
+  re_5:{title:"Resident Evil 5", sub:"Resident Evil 5", series:"África Ocidental escaldante · Dupla", desc:"Há destinos dos quais nunca se escapa. Chris e Sheva, costas com costas, entre o sol escaldante e a ruína."},
+  re_sepways:{title:"Caminhos Opostos · Filme", sub:"Resident Evil Separate Ways (Ada)", series:"Animação original · Ada Wong", desc:"Algumas missões não são sobre salvar — são sobre não deixar nada para trás. Uma vila enevoada e Ada olhando para trás: o caminho da solitária."},
+  re_re4:{title:"Resident Evil RE:4", sub:"Resident Evil RE:4", series:"Vila europeia · Conjunto", desc:"O pesadelo de Raccoon City acabou — mas o medo nunca acaba. Leon, Ada, Ashley e Luis reunidos diante do campanário da vila enevoada."},
+  re_3:{title:"Resident Evil 3", sub:"Resident Evil 3 Nemesis", series:"Queda de Raccoon City · Dupla", desc:"Raccoon City está infectada. Jill e Carlos, costas com costas, buscando uma saída pelas ruas em chamas."},
+  re_1:{title:"Resident Evil", sub:"Resident Evil (Jill e Chris)", series:"Origens na mansão · Dupla", desc:"A mansão guarda segredos sombrios — alguns deveriam ficar enterrados. Jill e Chris, costas com costas, onde nasceu o terror da série."},
+  re_0:{title:"Resident Evil 0", sub:"Resident Evil 0", series:"Trem da origem · Dupla", desc:"Dois estranhos, um só pesadelo. Rebecca e Billy ao lado do Ecliptic Express da meia-noite, onde começa o prólogo do mal."},
+  cp_johnny:{title:"Johnny Silverhand", sub:"Johnny Silverhand · Samurai", series:"Night City · Rockerboy", desc:"Alguns legados precisam acabar. O rockeiro rebelde sob a torre Arasaka — deixo este lugar melhor do que encontrei."},
+  re_veronica:{title:"CODE: Veronica", sub:"Resident Evil CODE:Veronica", series:"Pulp retrô · Survival horror",
+    desc:"Diagramada como uma revista de terror dos anos 2000: rosto em meio-tom, vincos gastos, cabeçalho vermelho e preto. Um novo pesadelo numa ilha remota, encadernado como uma edição jamais reimpressa."},
+  cp_panam:{title:"Filha das Terras Áridas", sub:"Panam Palmer · Aldecaldos", series:"Night City · Nômade",
+    desc:"Estradas do deserto e uma caravana nômade ao entardecer. Ela não precisa de uma cidade para saber quem é: tem sua família, seu povo — e isso basta."},
+  cp_jackie:{title:"Família é tudo", sub:"Jackie Welles · El Coyote Cojo", series:"Night City · Rua",
+    desc:"Um sonho de herói sob o neon. Nesta cidade você tem que fazer um nome — mas se tem família, tem tudo."},
+  rdr_arthur:{title:"Mais fantasmas que gente", sub:"Arthur Morgan", series:"Fronteira · Redenção",
+    desc:"Trilhos ao luar, um trem se aproximando. Dei tudo o que eu tinha — somos mais fantasmas que gente, o mundo não vai lembrar de nós, mas às vezes isso basta."},
+  rdr_john:{title:"O passado não esquece", sub:"John Marston", series:"Fronteira · Renascimento",
+    desc:"Uma fazenda ao entardecer dourado. Tento deixar o passado para trás, viver em paz, ser um homem melhor — mas aqui fora, o passado não esquece tão fácil."},
+  w_yennefer:{title:"Yennefer de Vengerberg", sub:"Yennefer · Vengerberg", series:"O Norte · Feiticeira",
+    desc:"A feiticeira de cabelos negros diante de um forte castigado pela tempestade. A magia é caos, arte e ciência — é o que mantém os monstros à distância."},
+  w_triss:{title:"Triss Merigold de Maribor", sub:"Triss Merigold · Maribor", series:"O Norte · Feiticeira",
+    desc:"O porto noturno e reluzente de Novigrad. Às vezes, a bondade é a mais corajosa das magias."},
+  w_keira:{title:"Keira Metz", sub:"Keira Metz", series:"O Norte · Feiticeira",
+    desc:"Uma cabana na floresta cercada de velas e elixires. O futuro nunca está selado — nós o moldamos a cada escolha, cada risco, cada sacrifício que suportamos."},
+  w_baron:{title:"O Barão Sanguinário", sub:"Philip Strenger", series:"O Norte · Velen",
+    desc:"As forcas e os corvos do pântano de Velen. Perdi gente boa — só restam cicatrizes e vergonha, então eu bebo, eu enfureço, e me agarro ao que sobrou."},
+  w_roche:{title:"Vernon Roche de Teméria", sub:"Vernon Roche · Faixas Azuis", series:"O Norte · Guerra",
+    desc:"O comandante das Faixas Azuis junto à fogueira. Morreram pelas Faixas e por Teméria — viveremos por eles, pois é por isso que lutamos."},
+  w_lambert:{title:"Lambert e Eskel de Kaer Morhen", sub:"Lambert e Eskel · Kaer Morhen", series:"O Norte · Escola do Lobo",
+    desc:"Dois bruxos da Escola do Lobo sob a fortaleza nevada. Mutações, provações, sangue e perda — no fim, só resta o caminho."},
+  w_hjalmar:{title:"Hjalmar e Cerys de Skellige", sub:"Hjalmar e Cerys · Skellige", series:"O Norte · Ilhas",
+    desc:"Skellige em meio às ondas e aos drakkars. Somos de Skellige — não nos ajoelhamos a reis nem a deuses, só ao mar e à glória."},
+  w_dandelion:{title:"Dandelion e Zoltan do Norte", sub:"Dandelion e Zoltan", series:"O Norte · Companheiros",
+    desc:"Um poeta e um anão na luz quente da Estalagem Martim-Pescador. Vida sem aventura é canção sem alaúde — antes um amigo de verdade que uma sala cheia de aplausos."},
+  w_regis:{title:"Regis", sub:"Regis · Blood and Wine", series:"Toussaint · Blood and Wine",
+    desc:"Um vinhedo ao luar, um castelo ao longe. Somos monstros, que não se esqueça — mas isso não significa que não possamos fazer o bem."},
+  w_olgierd:{title:"Olgierd von Everec", sub:"Olgierd · Hearts of Stone", series:"Hearts of Stone · Imortalidade",
+    desc:"Um casarão sob a tempestade, uma rosa em chamas. A imortalidade é uma maldição, não um presente."},
+  w_gaunter:{title:"Mestre Espelho, Gaunter O'Dimm", sub:"Gaunter O'Dimm · Hearts of Stone", series:"Hearts of Stone · O Pacto",
+    desc:"Uma encruzilhada e um crânio diante da Estalagem dos Sete Gatos. Todo pacto tem seu preço."}
+ },
+ ja:{
+    re_veronica2:{title:"CODE：Veronica · 刃", sub:"バイオハザード CODE:Veronica", series:"レトロ刊行物 · サバイバルホラー", desc:"2000年代ホラー誌のもう一つの表紙——網点、擦れた折り目、刃を咥えるクレア。孤島の新たな悪夢を、二度と増刷されぬ特別号として。"},
+  re_2:{title:"バイオハザード2", sub:"バイオハザード2", series:"ラクーンシティ陥落 · 群像", desc:"絶望の淵に立つ街。レオン、クレア、エイダ、シェリーが R.P.D. の影の下、悪夢の夜に立ち向かう。"},
+  re_requiem:{title:"レクイエム", sub:"バイオハザード Requiem", series:"療養院 · 新章", desc:"死者は安らがない。我らもまた。霧に閉ざされた療養院と並び立つ二人が、シリーズの恐怖をさらに深い闇へ。"},
+  re_village:{title:"ヴィレッジ", sub:"バイオハザード ヴィレッジ", series:"ゴシックの村 · 群像", desc:"どの一族にも悪魔がいる。雪の村、貴婦人、そして高みに君臨するミランダ——恐怖が生き延びるゴシックの群像。"},
+  re_7:{title:"バイオハザード7", sub:"バイオハザード7 レジデント イービル", series:"ルイジアナ · 一人称の恐怖", desc:"恐怖が我が家に帰る。ベイカー一家、朽ちた屋敷、一人称の閉塞感——サバイバルホラーの再定義。"},
+  re_6:{title:"バイオハザード6", sub:"バイオハザード6", series:"最後の砦 · 群像", desc:"もう希望はない、ここが最後の砦だ。レオン、クリス、エイダ、そして仲間たち——すべての糸が交わる終末の群像。"},
+  re_5:{title:"バイオハザード5", sub:"バイオハザード5", series:"灼熱の西アフリカ · 二人", desc:"逃れられない宿命がある。クリスとシェバが背中合わせに、灼熱と廃墟のあいだに立つ。"},
+  re_sepways:{title:"セパレートウェイズ · 映像", sub:"バイオハザード Separate Ways（エイダ編）", series:"オリジナルアニメ · エイダ・ウォン", desc:"救うための任務ではない、何も残さぬための任務だ。霧の山村と振り返るエイダ——孤高の者が歩む別れ道。"},
+  re_re4:{title:"バイオハザード RE:4", sub:"バイオハザード RE:4", series:"ヨーロッパの村 · 群像", desc:"ラクーンシティの悪夢は終わった。だが、恐怖は終わらない。レオン、エイダ、アシュリー、ルイスが霧の村の鐘楼に集う。"},
+  re_3:{title:"バイオハザード3", sub:"バイオハザード3 ネメシス", series:"ラクーンシティ陥落 · 二人", desc:"ラクーンシティは感染した。ジルとカルロスが背中合わせに、燃える街路に活路を探す。"},
+  re_1:{title:"バイオハザード", sub:"バイオハザード（ジルとクリス）", series:"洋館の起源 · 二人", desc:"洋館は暗い秘密を抱える——埋もれたままであるべきものも。ジルとクリスが背中合わせに、シリーズの恐怖が始まった場所で。"},
+  re_0:{title:"バイオハザード0", sub:"バイオハザード0", series:"始まりの列車 · 二人", desc:"二人の他人、ひとつの悪夢。レベッカとビリーが深夜のエクリプス・エクスプレスの傍らで、悪の序章を開く。"},
+  cp_johnny:{title:"ジョニー・シルバーハンド", sub:"ジョニー・シルバーハンド · Samurai", series:"ナイトシティ群像 · ロッカーボーイ", desc:"終わるべき伝説もある。アラサカタワーの下に立つ反逆のロッカーボーイ——来た時よりも、ここを良くして去る。"},
+  re_veronica:{title:"CODE：Veronica", sub:"バイオハザード CODE:Veronica", series:"レトロ刊行物 · サバイバルホラー",
+    desc:"2000年代のサバイバルホラー誌の表紙を模して——網点の顔、擦れた折り目、赤黒の題字。孤島で始まる新たな悪夢を、二度と増刷されない特別号として綴じた。"},
+  cp_panam:{title:"荒野の娘", sub:"パナム・パーマー · Aldecaldos", series:"ナイトシティ群像 · ノマド",
+    desc:"夕暮れのバッドランドの道と遊牧の車列。自分が何者かを街に教えてもらう必要はない——家族がいて、仲間がいる。それで十分だ。"},
+  cp_jackie:{title:"家族がすべて", sub:"ジャッキー・ウェルズ · El Coyote Cojo", series:"ナイトシティ群像 · ストリート",
+    desc:"ネオンの下のヒーローの夢。この街では名を上げなきゃ何者でもない——だが家族がいれば、すべてを手にしたも同然だ。"},
+  rdr_arthur:{title:"人よりも亡霊に近い", sub:"アーサー・モーガン", series:"フロンティア · 贖罪",
+    desc:"月夜の線路、迫りくる汽車。持てるすべてを君に渡した——俺たちは人というより亡霊で、世界は俺たちを覚えていない。だが時には、それで十分なんだ。"},
+  rdr_john:{title:"過去は忘れてくれない", sub:"ジョン・マーストン", series:"フロンティア · 再生",
+    desc:"金色の夕暮れに佇む牧場。過去を置き去りにして、静かに、まっとうに生きたい——だがこの荒野では、過去はそう簡単に忘れてくれない。"},
+  w_yennefer:{title:"ヴェンガーバーグのイェネファー", sub:"イェネファー · ヴェンガーバーグ", series:"北方群像 · 魔法使い",
+    desc:"嵐に打たれる城を背に立つ黒髪の魔女。魔法とは混沌であり、芸術であり、科学でもある——それこそが怪物を退ける唯一のもの。"},
+  w_triss:{title:"マリボーのトリス", sub:"トリス・メリゴールド · マリボー", series:"北方群像 · 魔法使い",
+    desc:"きらめくノヴィグラドの夜の港。時に、優しさこそが最も勇敢な魔法だ。"},
+  w_keira:{title:"ケイラ・メッツ", sub:"ケイラ・メッツ", series:"北方群像 · 魔法使い",
+    desc:"蝋燭と薬瓶に囲まれた森の小屋。未来は定まってなどいない——選択のひとつ、危険のひとつ、耐え抜く犠牲のひとつが、それを形づくる。"},
+  w_baron:{title:"血まみれ男爵", sub:"フィリップ・ストレンガー", series:"北方群像 · ヴェレン",
+    desc:"絞首台と鴉が支配するヴェレンの泥沼。善い者も、優しい者も失った——残ったのは傷と恥だけ。だから飲み、荒れ、残されたものにしがみつく。"},
+  w_roche:{title:"テメリアのヴェルノン・ロッシュ", sub:"ヴェルノン・ロッシュ · 青の縞隊", series:"北方群像 · 軍",
+    desc:"焚き火のそばに立つ青の縞隊の隊長。仲間は縞隊のため、テメリアのために死んだ——俺たちは彼らのために生きる。それが戦う理由だ。"},
+  w_lambert:{title:"ケィア・モルヘンのランバートとエスケル", sub:"ランバート & エスケル · ケィア・モルヘン", series:"北方群像 · 狼流派",
+    desc:"雪の要塞の下に立つ二人の狼流派のウィッチャー。変異、試練、血と喪失——最後に残るのは、ただ道だけ。"},
+  w_hjalmar:{title:"スケリッジのヒャルマルとセリス", sub:"ヒャルマル & セリス · スケリッジ", series:"北方群像 · 島々",
+    desc:"波濤と長船に囲まれたスケリッジ。我らはスケリッジの民——王にも神にも跪かず、ただ海と栄光にのみ膝を折る。"},
+  w_dandelion:{title:"北方のダンディリオンとゾルタン", sub:"ダンディリオン & ゾルタン", series:"北方群像 · 旅の仲間",
+    desc:"キングフィッシャー亭の暖かな灯に照らされた詩人とドワーフ。冒険なき人生はリュートなき歌——満室の喝采より、一人の真の友を。"},
+  w_regis:{title:"レジス", sub:"レジス · 血塗られた美酒", series:"トゥサン · 血塗られた美酒",
+    desc:"月下の葡萄畑と遠くの城。我らは怪物だ、それを忘れるな——だがそれは、善をなせぬという意味ではない。"},
+  w_olgierd:{title:"オルギエルド・フォン・エヴェレク", sub:"オルギエルド · 石の心", series:"石の心 · 不死",
+    desc:"嵐の館と燃える薔薇。不死とは呪いであって、贈り物ではない。"},
+  w_gaunter:{title:"鏡の達人 ガウンター・オディム", sub:"ガウンター・オディム · 石の心", series:"石の心 · 契約",
+    desc:"七匹の猫亭の前の岐路と髑髏。いかなる契約にも、その代償がある。"}
+ }
+};
+
+
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ========== 网格卡片：3D 倾斜 + 动态投影 + 待机呼吸 ========== */
+document.querySelectorAll('.frame').forEach(frame=>{
+  const tilt=frame.querySelector('.tilt');
+  const sheen=frame.querySelector('.sheen');
+  const shadow=frame.querySelector('.shadow');
+  let hovering=false, idleT=Math.random()*Math.PI*2, idleRAF=null, inView=false;
+
+  function applyTilt(rx,ry,z){
+    tilt.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg) translateZ(${z}px)`;
+    shadow.style.transform=`translateZ(-60px) translate(${-ry*2.4}px, ${26+rx*2.4}px)`;
+  }
+
+  /* 待机：极轻微的 3D 呼吸摆动，让海报像悬挂的实物 */
+  function idle(){
+    if(reduced) return;
+    idleT+=0.0065;
+    if(!hovering && inView){
+      applyTilt(Math.sin(idleT)*2.8, Math.cos(idleT*0.8)*3.4, Math.sin(idleT*0.6)*5);
+    }
+    idleRAF=requestAnimationFrame(idle);
+  }
+  const vio=new IntersectionObserver(es=>es.forEach(e=>{
+    inView=e.isIntersecting;
+    if(inView && !idleRAF) idle();
+  }),{threshold:.2});
+  vio.observe(frame);
+
+  if(!reduced){
+    frame.addEventListener('pointerenter',()=>{hovering=true;});
+    frame.addEventListener('pointermove',e=>{
+      const r=frame.getBoundingClientRect();
+      const px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+      const rx=(py-.5)*-14, ry=(px-.5)*16;
+      tilt.style.transition='transform .08s linear';
+      shadow.style.transition='transform .08s linear';
+      applyTilt(rx,ry,22);
+      sheen.style.background=`linear-gradient(${115+ry*4}deg, rgba(255,255,255,0) ${px*40}%, rgba(255,253,245,.28) ${px*60+20}%, rgba(255,255,255,0) ${px*60+40}%)`;
+    });
+    frame.addEventListener('pointerleave',()=>{
+      hovering=false;
+      tilt.style.transition='transform .7s cubic-bezier(.22,1,.36,1)';
+      shadow.style.transition='transform .7s ease';
+    });
+  }
+  const open=()=>openLB(+frame.closest('.work').dataset.idx);
+  frame.addEventListener('click',open);
+  frame.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+});
+
+/* ========== 滚动入场（3D 翻起） ========== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+}),{threshold:.12});
+document.querySelectorAll('.sr').forEach(el=>io.observe(el));
+
+/* ========== 灯箱：悬停倾斜 + 拖拽自由翻转 + 惯性回弹 ========== */
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),
+      lbTilt=document.getElementById('lbTilt'),lbStage=document.getElementById('lbStage'),
+      lbSheen=document.getElementById('lbSheen'),lbShadow=document.getElementById('lbShadow');
+let lastFocus=null;
+let drag={on:false,sx:0,sy:0,rx:0,ry:0,brx:0,bry:0};
+
+function lbApply(rx,ry){
+  lbTilt.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`;
+  lbShadow.style.transform=`translateZ(-80px) translate(${-ry*1.8}px, ${34+rx*1.8}px)`;
+}
+
+function openLBWork(w, src){
+  lbImg.src=src;lbImg.alt='《'+w.title+'》— '+w.game;
+  document.getElementById('lbNo').textContent=w.no;
+  document.getElementById('lbTitle').textContent=w.title;
+  document.getElementById('lbGame').textContent=w.game;
+  document.getElementById('lbSeries').textContent=w.series;
+  document.getElementById('lbDesc').textContent=w.desc;
+  document.getElementById('lbSpecs').innerHTML=w.specs.map(s=>`<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join('');
+  lastFocus=document.activeElement;
+  drag={on:false,sx:0,sy:0,rx:0,ry:0,brx:0,bry:0};
+  lbApply(0,0);
+  lb.classList.add('open');lb.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  document.getElementById('lbClose').focus();
+}
+function openLB(i){
+  const w=WORKS[i];
+  const src=document.querySelectorAll('#collection .work')[i].querySelector('img').src;
+  openLBWork(w, src);
+}
+function closeLB(){
+  lb.classList.remove('open');lb.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+  lbTilt.style.transform='none';
+  if(lastFocus)lastFocus.focus();
+}
+document.getElementById('lbClose').addEventListener('click',closeLB);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeLB();});
+
+if(!reduced){
+  /* 拖拽自由翻转（范围更大，最大 ±40°） */
+  lbStage.addEventListener('pointerdown',e=>{
+    drag.on=true;drag.sx=e.clientX;drag.sy=e.clientY;
+    drag.brx=drag.rx;drag.bry=drag.ry;
+    lbTilt.style.transition='none';
+    lbStage.setPointerCapture(e.pointerId);
+  });
+  lbStage.addEventListener('pointermove',e=>{
+    const r=lbStage.getBoundingClientRect();
+    const px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+    if(drag.on){
+      drag.ry=Math.max(-40,Math.min(40, drag.bry+(e.clientX-drag.sx)*0.22));
+      drag.rx=Math.max(-32,Math.min(32, drag.brx-(e.clientY-drag.sy)*0.22));
+      lbApply(drag.rx,drag.ry);
+    }else{
+      /* 仅悬停：跟随光标的轻倾斜 */
+      const rx=(py-.5)*-15, ry=(px-.5)*18;
+      lbTilt.style.transition='transform .07s linear';
+      lbApply(rx,ry);
+    }
+    lbSheen.style.background=`linear-gradient(${110+(drag.on?drag.ry:0)*3}deg, rgba(255,255,255,0) ${px*38}%, rgba(255,253,245,.3) ${px*58+18}%, rgba(255,255,255,0) ${px*58+38}%)`;
+  });
+  function endDrag(){
+    if(!drag.on)return;
+    drag.on=false;
+    /* 惯性回弹至水平 */
+    lbTilt.style.transition='transform .9s cubic-bezier(.18,1.2,.3,1)';
+    drag.rx=0;drag.ry=0;
+    lbApply(0,0);
+  }
+  lbStage.addEventListener('pointerup',endDrag);
+  lbStage.addEventListener('pointercancel',endDrag);
+  lbStage.addEventListener('pointerleave',()=>{
+    if(drag.on)return;
+    lbTilt.style.transition='transform .7s cubic-bezier(.22,1,.36,1)';
+    lbApply(0,0);
+  });
+}
+
+/* 分类索引：点击进入对应游戏分类子页 */
+document.querySelectorAll('.idx-row').forEach(row=>{
+  row.addEventListener('click',()=>{openGallery(+row.dataset.goto);});
+  row.style.cursor='pointer';
+});
+
+/* ========== 首屏 3D 展台：景深轮转 + 视差 + 自动巡展 ========== */
+(function(){
+  const stage=document.getElementById('stage');
+  if(!stage)return;
+  const rig=document.getElementById('stageRig');
+  const cards=[...rig.querySelectorAll('.scard')];
+  const cap=document.getElementById('stageCaption');
+  const capHall=cap.querySelector('.hall'),capNm=cap.querySelector('.nm'),capGm=cap.querySelector('.gm');
+  const HALL_NO={0:'03',1:'04',2:'02',3:'01'};
+
+  /* 四个景深槽位：正面 / 右翼 / 纵深 / 左翼 */
+  const SLOTS=[
+    {t:'translate(-50%,-52%) translateZ(170px) rotateY(0deg)',        f:'none',            o:1,  z:40},
+    {t:'translate(26%,-50%) translateZ(-150px) rotateY(-32deg)',     f:'brightness(.88)', o:.95,z:30},
+    {t:'translate(-50%,-47%) translateZ(-380px) rotateY(0deg)',      f:'brightness(.74)', o:.85,z:20},
+    {t:'translate(-126%,-50%) translateZ(-150px) rotateY(32deg)',    f:'brightness(.88)', o:.95,z:30}
+  ];
+  let front=0, timer=null;
+
+  function paintCaption(){
+    const idx=+cards[front].dataset.idx;
+    const w=WORKS[idx];
+    capHall.textContent=(LANG==='ja'?'展示室 ':(LANG==='zh'||LANG==='tw')?'展厅 ':'Hall ')+HALL_NO[idx];
+    capNm.textContent=w.title;
+    capGm.textContent=w.cat;
+  }
+  function layout(){
+    cards.forEach((card,i)=>{
+      const s=SLOTS[(i-front+4)%4];
+      card.style.transform=s.t;
+      card.style.filter=s.f;
+      card.style.opacity=s.o;
+      card.style.zIndex=s.z;
+      card.classList.toggle('is-front',i===front);
+    });
+    cap.style.opacity=0;
+    setTimeout(()=>{paintCaption();cap.style.opacity=1;},220);
+  }
+  window.__refreshStageCaption=()=>{paintCaption();};
+  function go(i){front=((i%4)+4)%4;layout();}
+  function next(){go(front+1);}
+
+  /* 点击：侧翼转到正面；正面打开细赏 */
+  cards.forEach((card,i)=>{
+    card.addEventListener('click',()=>{
+      if(i===front){openLB(+card.dataset.idx);}
+      else{go(i);restart();}
+    });
+  });
+
+  /* 鼠标视差：整个展台随光标转动 */
+  if(!reduced){
+    stage.addEventListener('pointermove',e=>{
+      const r=stage.getBoundingClientRect();
+      const px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+      rig.style.transform=`rotateY(${(px-.5)*10}deg) rotateX(${(py-.5)*-7}deg)`;
+    });
+    stage.addEventListener('pointerleave',()=>{rig.style.transform='none';});
+  }
+
+  /* 自动巡展（悬停暂停） */
+  function restart(){
+    if(reduced)return;
+    clearInterval(timer);
+    timer=setInterval(next,5200);
+  }
+  stage.addEventListener('pointerenter',()=>clearInterval(timer));
+  stage.addEventListener('pointerleave',restart);
+
+  layout();restart();
+})();
+
+/* ========== 订阅通讯 ========== */
+(function(){
+  const email=document.getElementById('nlEmail'),
+        btn=document.getElementById('nlBtn'),
+        note=document.getElementById('nlNote');
+  function submit(){
+    const v=(email.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      note.style.color='var(--muted)';
+      note.textContent=T().nl_bad;
+      return;
+    }
+    note.style.color='var(--gold)';
+    note.textContent=T().nl_ok;
+    email.value='';
+  }
+  btn.addEventListener('click',submit);
+  email.addEventListener('keydown',e=>{if(e.key==='Enter')submit();});
+})();
+
+/* ========== 多语言引擎 ========== */
+function renderPlates(){
+  document.querySelectorAll('#collection .work').forEach(art=>{
+    const w=WORKS[+art.dataset.idx];
+    art.querySelector('.no').textContent=w.no;
+    art.querySelector('.title').textContent=w.title;
+    art.querySelector('.cat').textContent=w.cat;
+    art.querySelector('.meta').textContent=w.meta;
+    const frame=art.querySelector('.frame');
+    if(frame)frame.setAttribute('aria-label',T().examine+'：'+w.title);
+  });
+}
+function renderIndex(){
+  const t=T();
+  document.querySelectorAll('.idx-row').forEach(row=>{
+    const i=+row.dataset.goto;
+    row.querySelector('.nm').textContent=WORKS[i].cat;
+    const n=(GAL_MEMBERS[GAL_KEYS[i]]||[]).length||1;
+    const pc=row.querySelector('.pc');
+    if(pc)pc.textContent=(t.gal_total||'{n} works').replace('{n}',n);
+  });
+}
+function applyLang(lang){
+  if(!I18N[lang])return;
+  LANG=lang;
+  const t=T();
+  document.documentElement.lang = lang==='zh'?'zh-CN':lang==='tw'?'zh-TW':lang==='pt'?'pt-BR':lang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k=el.getAttribute('data-i18n'); if(t[k]!=null)el.textContent=t[k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{
+    const k=el.getAttribute('data-i18n-html'); if(t[k]!=null)el.innerHTML=t[k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k=el.getAttribute('data-i18n-ph'); if(t[k]!=null){el.setAttribute('placeholder',t[k]);el.setAttribute('aria-label',t[k]);}
+  });
+  WORKS=buildWorks();
+  renderPlates();renderIndex();
+  if(window.__refreshStageCaption)window.__refreshStageCaption();
+  if(window.__refreshGallery)window.__refreshGallery();
+  document.getElementById('langCurrent').textContent=t.label;
+  document.querySelectorAll('#langMenu li').forEach(li=>li.classList.toggle('on',li.dataset.lang===lang));
+  try{localStorage.setItem('gp_lang',lang);}catch(e){}
+}
+
+/* 语言切换菜单 */
+(function(){
+  const wrap=document.getElementById('lang'),
+        btn=document.getElementById('langBtn'),
+        menu=document.getElementById('langMenu');
+  LANG_ORDER.forEach(code=>{
+    const li=document.createElement('li');
+    li.dataset.lang=code;li.setAttribute('role','option');
+    li.innerHTML=`<span>${I18N[code].label}</span><span class="tag">${I18N[code].tag}</span>`;
+    li.addEventListener('click',()=>{applyLang(code);close();});
+    menu.appendChild(li);
+  });
+  function open(){wrap.classList.add('open');btn.setAttribute('aria-expanded','true');}
+  function close(){wrap.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',e=>{e.stopPropagation();wrap.classList.contains('open')?close():open();});
+  document.addEventListener('click',e=>{if(!wrap.contains(e.target))close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+
+  /* 初始语言：本地存储 > 浏览器偏好 > 中文 */
+  let init='zh';
+  try{const saved=localStorage.getItem('gp_lang');if(saved&&I18N[saved])init=saved;else{
+    const n=(navigator.language||'').toLowerCase();
+    if(n.startsWith('en'))init='en';
+    else if(n==='zh-tw'||n==='zh-hk'||n==='zh-hant')init='tw';
+    else if(n.startsWith('zh'))init='zh';
+    else if(n.startsWith('fr'))init='fr';
+    else if(n.startsWith('es'))init='es';
+    else if(n.startsWith('pt'))init='pt';
+    else if(n.startsWith('ja'))init='ja';
+  }}catch(e){}
+  applyLang(init);
+})();
+
+/* 共享图片数据，避免重复内嵌 */
+const IMG={1:"assets/img/1.jpg",2:"assets/img/2.jpg",3:"assets/img/3.jpg",4:"assets/img/4.jpg"};
+document.querySelectorAll('img[data-k]').forEach(im=>{
+  const inHero=!!im.closest('.hero');
+  im.decoding='async';
+  im.loading=inHero?'eager':'lazy';        // 首屏Hero立即加载，陈列区滚动到再加载
+  if(inHero)im.fetchPriority='high';
+  im.src=IMG[im.dataset.k];
+  const rf=im.parentElement.querySelector('.reflect');
+  if(rf)rf.style.backgroundImage=`url(${IMG[im.dataset.k]})`;
+});
+
+/* 子页新海报图片（slug -> base64） */
+const IMG2={
+  re_veronica:"assets/img/re_veronica.jpg",
+  cp_panam:"assets/img/cp_panam.jpg",
+  cp_jackie:"assets/img/cp_jackie.jpg",
+  rdr_arthur:"assets/img/rdr_arthur.jpg",
+  rdr_john:"assets/img/rdr_john.jpg",
+  w_yennefer:"assets/img/w_yennefer.jpg",
+  w_triss:"assets/img/w_triss.jpg",
+  w_keira:"assets/img/w_keira.jpg",
+  w_baron:"assets/img/w_baron.jpg",
+  w_roche:"assets/img/w_roche.jpg",
+  w_lambert:"assets/img/w_lambert.jpg",
+  w_hjalmar:"assets/img/w_hjalmar.jpg",
+  w_dandelion:"assets/img/w_dandelion.jpg",
+  w_regis:"assets/img/w_regis.jpg",
+  w_olgierd:"assets/img/w_olgierd.jpg",
+  w_gaunter:"assets/img/w_gaunter.jpg",
+  cp_johnny:"assets/img/cp_johnny.jpg",
+  re_veronica2:"assets/img/re_veronica2.jpg",
+  re_requiem:"assets/img/re_requiem.jpg",
+  re_village:"assets/img/re_village.jpg",
+  re_7:"assets/img/re_7.jpg",
+  re_6:"assets/img/re_6.jpg",
+  re_5:"assets/img/re_5.jpg",
+  re_sepways:"assets/img/re_sepways.jpg",
+  re_re4:"assets/img/re_re4.jpg",
+  re_3:"assets/img/re_3.jpg",
+  re_1:"assets/img/re_1.jpg",
+  re_0:"assets/img/re_0.jpg",
+  re_2:"assets/img/re_2.jpg"
+};
+/* 四个分类的主海报复用首页大图 */
+const MAIN_IMG={re_main:IMG[1], cp_main:IMG[2], rdr_main:IMG[3], witcher_main:IMG[4]};
+function imgFor(slug){return MAIN_IMG[slug]||IMG2[slug];}
+
+/* ========== 馆藏分类子页 ========== */
+(function(){
+  const sec=document.getElementById('gallery'),
+        grid=document.getElementById('galGrid'),
+        back=document.getElementById('galBack');
+  const homeSections=['#collection','#index','#about','#newsletter'].map(s=>document.querySelector(s)).filter(Boolean);
+  const hero=document.querySelector('.hero');
+  let curCat=null;
+
+  function plateFor(slug){
+    const t=T();
+    if(MAIN_IMG[slug]){ // 主海报：复用 WORKS 文案
+      const idx={re_main:0,cp_main:1,rdr_main:2,witcher_main:3}[slug];
+      const w=WORKS[idx];
+      return {no:w.no,title:w.title,sub:w.game,series:w.series,desc:w.desc,
+        specs:w.specs, game:w.game};
+    }
+    const x=(GAL_TXT[LANG]&&GAL_TXT[LANG][slug])||GAL_TXT.en[slug];
+    return {no:null,title:x.title,sub:x.sub,series:x.series,desc:x.desc,
+      game:x.sub,
+      specs:[[t.spec_game,x.sub],[t.spec_size,t.val_size],[t.spec_craft,t.val_craft],[t.spec_status,t.val_status]]};
+  }
+
+  function renderGallery(){
+    if(curCat==null)return;
+    const catKey=GAL_KEYS[curCat];
+    const t=T();
+    document.getElementById('galNo').textContent='CAT.0'+(curCat+1);
+    document.getElementById('galTitle').textContent=WORKS[curCat].cat;
+    const members=GAL_MEMBERS[catKey];
+    document.getElementById('galCount').textContent=(t.gal_total||'共 {n} 件作品').replace('{n}',members.length);
+    grid.innerHTML='';
+    members.forEach((m,i)=>{
+      const p=plateFor(m.img);
+      const no=p.no||('NO.0'+(curCat+1)+(i+1<10?'0':'')+(i+1));
+      const src=imgFor(m.img);
+      const art=document.createElement('article');
+      art.className='work';
+      art.innerHTML=`
+        <div class="frame" tabindex="0" role="button" aria-label="${t.examine}：${p.title}">
+          <div class="shadow"></div>
+          <div class="tilt">
+            <img src="${src}" loading="lazy" decoding="async" alt="《${p.title}》— ${p.game}">
+            <div class="sheen"></div>
+            <div class="float-no">${no}</div>
+            <div class="hint">${t.examine}</div>
+          </div>
+        </div>
+        <div class="plate">
+          <div class="no">${no}</div>
+          <div class="title">${p.title}</div>
+          <div class="cat">${p.sub}</div>
+          <div class="meta">${p.series}</div>
+        </div>`;
+      grid.appendChild(art);
+      const frame=art.querySelector('.frame');
+      const w={no,title:p.title,game:p.game,series:p.series,desc:p.desc,specs:p.specs};
+      const open=()=>openLBWork(w,src);
+      frame.addEventListener('click',open);
+      frame.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+      bindTilt(frame);
+    });
+  }
+  window.__refreshGallery=()=>{if(sec.classList.contains('show'))renderGallery();};
+
+  /* 卡片 3D 倾斜（与陈列区一致的轻量版） */
+  function bindTilt(frame){
+    if(reduced)return;
+    const tilt=frame.querySelector('.tilt'),sheen=frame.querySelector('.sheen'),shadow=frame.querySelector('.shadow');
+    frame.addEventListener('pointermove',e=>{
+      const r=frame.getBoundingClientRect();
+      const px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+      const rx=(py-.5)*-12, ry=(px-.5)*14;
+      tilt.style.transition='transform .08s linear';
+      tilt.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg) translateZ(18px)`;
+      if(shadow)shadow.style.transform=`translateZ(-50px) translate(${-ry*2}px,${20+rx*2}px)`;
+      if(sheen)sheen.style.background=`linear-gradient(${115+ry*4}deg, rgba(255,255,255,0) ${px*40}%, rgba(255,253,245,.28) ${px*60+20}%, rgba(255,255,255,0) ${px*60+40}%)`;
+    });
+    frame.addEventListener('pointerleave',()=>{
+      tilt.style.transition='transform .7s cubic-bezier(.22,1,.36,1)';
+      tilt.style.transform='none';
+      if(shadow)shadow.style.transform='';
+    });
+  }
+
+  window.openGallery=function(cat){
+    curCat=cat;
+    hero.style.display='none';
+    homeSections.forEach(s=>s.style.display='none');
+    sec.style.display='block';sec.classList.add('show');
+    sec.setAttribute('aria-hidden','false');
+    renderGallery();
+    window.scrollTo({top:0,behavior:'instant'in window?'instant':'auto'});
+  };
+  function closeGallery(){
+    sec.classList.remove('show');sec.style.display='none';
+    sec.setAttribute('aria-hidden','true');
+    hero.style.display='';
+    homeSections.forEach(s=>s.style.display='');
+    curCat=null;
+    document.getElementById('index').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  back.addEventListener('click',closeGallery);
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&sec.classList.contains('show')&&!lb.classList.contains('open'))closeGallery();
+  });
+})();
+
+/* ========== 新增动态效果 ========== */
+(function(){
+  /* 滚动提示文案接入多语言系统 */
+  const CUE={en:'Scroll',zh:'向下浏览',tw:'向下瀏覽',fr:'Défiler',es:'Desliza',pt:'Role',ja:'スクロール'};
+  if(typeof I18N!=='undefined'){
+    Object.keys(CUE).forEach(l=>{if(I18N[l])I18N[l].scroll_cue=CUE[l];});
+    const lbl=document.querySelector('#scrollCue [data-i18n="scroll_cue"]');
+    if(lbl&&I18N[LANG]&&I18N[LANG].scroll_cue)lbl.textContent=I18N[LANG].scroll_cue;
+  }
+
+  const progress=document.getElementById('progress');
+  const header=document.querySelector('header');
+  const cue=document.getElementById('scrollCue');
+
+  /* 1+2+4：单一滚动处理（rAF 节流） */
+  let ticking=false;
+  function onScroll(){
+    const y=window.scrollY||document.documentElement.scrollTop;
+    const h=document.documentElement.scrollHeight-window.innerHeight;
+    if(progress)progress.style.width=(h>0?(y/h*100):0)+'%';
+    if(header)header.classList.toggle('condensed',y>40);
+    if(cue)cue.style.opacity=y>60?'0':'1';
+    ticking=false;
+  }
+  window.addEventListener('scroll',()=>{
+    if(!ticking){ticking=true;requestAnimationFrame(onScroll);}
+  },{passive:true});
+  onScroll();
+
+  /* 3：Hero 漂浮金尘（尊重无障碍偏好） */
+  const motes=document.getElementById('motes');
+  if(motes && !reduced){
+    const N=22;
+    for(let i=0;i<N;i++){
+      const m=document.createElement('span');
+      m.className='mote';
+      const size=2+Math.random()*4.5;       // 2–6.5px，更易察觉
+      m.style.width=m.style.height=size+'px';
+      m.style.left=(Math.random()*100)+'%';
+      m.style.setProperty('--dx',(Math.random()*60-30)+'px');
+      m.style.animationDuration=(10+Math.random()*11)+'s';
+      m.style.animationDelay=(-Math.random()*16)+'s';
+      motes.appendChild(m);
+    }
+  }
+})();
+</script>
+</body>
+</html>
